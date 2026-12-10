@@ -30,6 +30,7 @@
     { "source": "/produk/sand-filter", "destination": "/produk?kategori=filter", "permanent": false },
     { "source": "/produk/skimmer-box", "destination": "/produk?kategori=fittings", "permanent": false },
     { "source": "/produk/fitting-kolam", "destination": "/produk?kategori=fittings", "permanent": false },
-    { "source": "/layanan/sistem-sirkulasi-filtrasi", "destination": "/layanan", "permanent": false }
+    { "source": "/layanan/sistem-sirkulasi-filtrasi", "destination": "/layanan", "permanent": false },
+    { "source": "/kolam-renang", "destination": "/kolam-renang/bandung-jabar", "permanent": false }
   ]
 }

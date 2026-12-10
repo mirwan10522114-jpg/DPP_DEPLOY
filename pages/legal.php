@@ -40,6 +40,7 @@ require __DIR__ . '/../includes/header.php';
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/')) ?>">Beranda — Dunia Pool &amp; Pond (Sejak 1997)</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/tentang-kami')) ?>">Tentang Kami — Profil, Visi Misi &amp; Standar Teknis</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/layanan')) ?>">Layanan Kami — 8 Layanan Terpadu &amp; Sistem Sirkulasi</a></li>
+                    <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/kolam-renang/bandung-jabar')) ?>">Jasa Pembuatan &amp; Renovasi Kolam Renang Bandung &amp; Jawa Barat</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/proyek')) ?>">Portofolio Proyek &amp; Video Desain 3D</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/galeri')) ?>">Galeri Foto Perusahaan Dunia Pool &amp; Pond</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/manajemen-proyek')) ?>">Manajemen Proyek (7 Tahap SOP) &amp; Tanya Jawab (FAQ)</a></li>

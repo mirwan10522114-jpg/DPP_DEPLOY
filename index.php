@@ -33,6 +33,7 @@ $redirects = [
     '/layanan/desain-konsultasi'         => '/layanan#desain-konsultasi',
     '/layanan/perawatan-kolam'           => '/layanan#perawatan-kolam',
     '/layanan/pengolahan-air'            => '/layanan#pengolahan-air',
+    '/kolam-renang'                      => '/kolam-renang/bandung-jabar',
     '/produk/pompa-sirkulasi'            => '/produk#pompa',
     '/produk/pompa-kolam'                => '/produk#pompa',
     '/produk/sand-filter'                => '/produk#filter',
@@ -57,6 +58,10 @@ switch ($route) {
 
     case '/layanan':
         require __DIR__ . '/pages/layanan.php';
+        break;
+
+    case '/kolam-renang/bandung-jabar':
+        require __DIR__ . '/pages/bandung-jabar.php';
         break;
 
     case '/proyek':

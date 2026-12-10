@@ -10,7 +10,8 @@ declare(strict_types=1);
 $routes = [
     'beranda'           => ['file' => 'index.html', 'page' => '/pages/beranda.php'],
     'tentang-kami'      => ['file' => 'tentang-kami.html', 'page' => '/pages/tentang.php'],
-    'layanan'           => ['file' => 'layanan.html', 'page' => '/pages/layanan.php'],
+    'layanan'                   => ['file' => 'layanan.html', 'page' => '/pages/layanan.php'],
+    'kolam-renang/bandung-jabar' => ['file' => 'kolam-renang/bandung-jabar.html', 'page' => '/pages/bandung-jabar.php'],
     'proyek'            => ['file' => 'proyek.html', 'page' => '/pages/proyek.php'],
     'galeri'            => ['file' => 'galeri.html', 'page' => '/pages/galeri.php'],
     'manajemen-proyek'  => ['file' => 'manajemen-proyek.html', 'page' => '/pages/manajemen.php'],
@@ -92,7 +93,12 @@ foreach ($routes as $key => $spec) {
         exit(1);
     }
 
-    $outPath = $distDir . DIRECTORY_SEPARATOR . $spec['file'];
+    $outPath = $distDir . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $spec['file']);
+    $outParent = dirname($outPath);
+    if (!is_dir($outParent) && !mkdir($outParent, 0775, true) && !is_dir($outParent)) {
+        fwrite(STDERR, "Failed creating directory {$outParent}\n");
+        exit(1);
+    }
     if (file_put_contents($outPath, $stdout) === false) {
         fwrite(STDERR, "Failed writing {$outPath}\n");
         exit(1);

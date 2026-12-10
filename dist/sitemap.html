@@ -75,6 +75,16 @@
         };
     </script>
     <style>
+        a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
+            cursor: pointer;
+        }
+        button:disabled, input:disabled, select:disabled, textarea:disabled {
+            cursor: not-allowed;
+        }
+        :focus-visible {
+            outline: 2px solid #DFB465;
+            outline-offset: 2px;
+        }
         @media (prefers-reduced-motion: no-preference) {
             .reveal-up {
                 opacity: 0;
@@ -352,6 +362,7 @@
                     <li><a class="hover:text-gold-600 font-medium underline" href="/">Beranda — Dunia Pool &amp; Pond (Sejak 1997)</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="/tentang-kami">Tentang Kami — Profil, Visi Misi &amp; Standar Teknis</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="/layanan">Layanan Kami — 8 Layanan Terpadu &amp; Sistem Sirkulasi</a></li>
+                    <li><a class="hover:text-gold-600 font-medium underline" href="/kolam-renang/bandung-jabar">Jasa Pembuatan &amp; Renovasi Kolam Renang Bandung &amp; Jawa Barat</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="/proyek">Portofolio Proyek &amp; Video Desain 3D</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="/galeri">Galeri Foto Perusahaan Dunia Pool &amp; Pond</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="/manajemen-proyek">Manajemen Proyek (7 Tahap SOP) &amp; Tanya Jawab (FAQ)</a></li>

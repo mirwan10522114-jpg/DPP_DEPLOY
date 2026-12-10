@@ -97,6 +97,16 @@ $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selecti
         };
     </script>
     <style>
+        a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
+            cursor: pointer;
+        }
+        button:disabled, input:disabled, select:disabled, textarea:disabled {
+            cursor: not-allowed;
+        }
+        :focus-visible {
+            outline: 2px solid #DFB465;
+            outline-offset: 2px;
+        }
         @media (prefers-reduced-motion: no-preference) {
             .reveal-up {
                 opacity: 0;
