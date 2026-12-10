@@ -6,6 +6,9 @@ http_response_code(404);
 $pageTitle = 'Halaman Tidak Ditemukan — Dunia Pool & Pond';
 $activeNav = '';
 $showPreFooterCta = false;
+$metaDescription = 'Halaman yang Anda tuju tidak tersedia atau telah dipindahkan di situs resmi Dunia Pool & Pond.';
+$pageRobots = 'noindex, follow';
+$pageCanonical = '';
 
 require __DIR__ . '/../includes/head.php';
 require __DIR__ . '/../includes/header.php';

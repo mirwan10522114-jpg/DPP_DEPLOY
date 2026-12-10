@@ -12,6 +12,19 @@ $heading = $titles[$legalMode] ?? $titles['privacy'];
 $pageTitle = $heading . ' — Dunia Pool & Pond';
 $activeNav = '';
 $showPreFooterCta = false;
+$legalDescriptions = [
+    'privacy' => 'Kebijakan privasi penanganan informasi konsultasi teknis dan kontak resmi Dunia Pool & Pond.',
+    'terms'   => 'Ketentuan layanan konsultasi teknis, pengadaan peralatan resmi, dan pengerjaan konstruksi kolam renang Dunia Pool & Pond.',
+    'sitemap' => 'Peta situs (HTML sitemap) seluruh halaman utama di website resmi Dunia Pool & Pond.',
+];
+$legalCanonicals = [
+    'privacy' => 'https://www.duniapoolandpond.my.id/kebijakan-privasi',
+    'terms'   => 'https://www.duniapoolandpond.my.id/ketentuan-layanan',
+    'sitemap' => 'https://www.duniapoolandpond.my.id/sitemap',
+];
+$metaDescription = $legalDescriptions[$legalMode] ?? $legalDescriptions['privacy'];
+$pageCanonical = $legalCanonicals[$legalMode] ?? $legalCanonicals['privacy'];
+$pageRobots = $legalMode === 'sitemap' ? 'noindex, follow' : 'index, follow';
 
 require __DIR__ . '/../includes/head.php';
 require __DIR__ . '/../includes/header.php';

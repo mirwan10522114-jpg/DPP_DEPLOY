@@ -5,6 +5,40 @@ declare(strict_types=1);
 $pageTitle = 'Dunia Pool & Pond — The Pool Specialist Sejak 1997';
 $activeNav = 'beranda';
 $showPreFooterCta = true;
+$pageCanonical = 'https://www.duniapoolandpond.my.id/';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'HomeAndConstructionBusiness',
+        'name' => 'Dunia Pool & Pond',
+        'alternateName' => 'Dunia Pool & Pond - The Pool Specialist',
+        'url' => 'https://www.duniapoolandpond.my.id/',
+        'logo' => 'https://www.duniapoolandpond.my.id/images/brand/logo-dpp.png',
+        'image' => 'https://www.duniapoolandpond.my.id/images/hero/kolam-villa.jpg',
+        'description' => 'Dunia Pool & Pond adalah spesialis konstruksi kolam renang, sistem sirkulasi & filtrasi, pengadaan peralatan filter & pompa, bahan kimia, serta perawatan kolam sejak 1997 di Padalarang, Bandung Barat.',
+        'foundingDate' => '1997-08-10',
+        'telephone' => '+6282118075560',
+        'address' => [
+            '@type' => 'PostalAddress',
+            'addressLocality' => 'Padalarang',
+            'addressRegion' => 'Jawa Barat',
+            'addressCountry' => 'ID',
+        ],
+        'openingHours' => 'Mo-Sa 08:00-17:00',
+        'areaServed' => ['Bandung Raya', 'Jawa Barat', 'Indonesia'],
+        'sameAs' => [
+            'https://www.instagram.com/duniapoolnpond/',
+            'https://youtu.be/I52l1338954?si=0qZSMHI5d7VRCQGS',
+        ],
+    ],
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'WebSite',
+        'name' => 'Dunia Pool & Pond',
+        'url' => 'https://www.duniapoolandpond.my.id/',
+        'inLanguage' => 'id-ID',
+    ],
+];
 
 $allServices = get_all_services();
 $projects = get_featured_projects();

@@ -2,8 +2,15 @@
 
 declare(strict_types=1);
 
+$siteOrigin = 'https://www.duniapoolandpond.my.id';
 $pageTitle = $pageTitle ?? 'Dunia Pool & Pond — The Pool Specialist Sejak 1997';
 $metaDescription = $metaDescription ?? 'Dunia Pool & Pond adalah spesialis konstruksi kolam renang, sistem sirkulasi & filtrasi, pengadaan peralatan filter & pompa, bahan kimia, serta perawatan kolam sejak 1997 di Padalarang, Bandung Barat.';
+$pageCanonical = $pageCanonical ?? ($siteOrigin . '/');
+$pageRobots = $pageRobots ?? 'index, follow';
+$pageOgType = $pageOgType ?? 'website';
+$pageOgImage = $pageOgImage ?? ($siteOrigin . '/images/hero/kolam-villa.jpg');
+$pageOgImageAlt = $pageOgImageAlt ?? 'Dunia Pool & Pond, spesialis konstruksi dan peralatan kolam renang sejak 1997';
+$pageSchemas = $pageSchemas ?? [];
 $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selection:bg-gold-400/30 selection:text-navy-950 flex flex-col min-h-screen';
 ?>
 <!DOCTYPE html>
@@ -23,7 +30,28 @@ $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selecti
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title><?= e($pageTitle) ?></title>
     <meta content="<?= e($metaDescription) ?>" name="description" />
+    <meta content="<?= e($pageRobots) ?>" name="robots" />
+<?php if ($pageCanonical !== ''): ?>
+    <link href="<?= e($pageCanonical) ?>" rel="canonical" />
+<?php endif; ?>
+    <meta content="<?= e($pageOgType) ?>" property="og:type" />
+    <meta content="id_ID" property="og:locale" />
+    <meta content="Dunia Pool &amp; Pond" property="og:site_name" />
+    <meta content="<?= e($pageTitle) ?>" property="og:title" />
+    <meta content="<?= e($metaDescription) ?>" property="og:description" />
+<?php if ($pageCanonical !== ''): ?>
+    <meta content="<?= e($pageCanonical) ?>" property="og:url" />
+<?php endif; ?>
+    <meta content="<?= e($pageOgImage) ?>" property="og:image" />
+    <meta content="<?= e($pageOgImageAlt) ?>" property="og:image:alt" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="<?= e($pageTitle) ?>" name="twitter:title" />
+    <meta content="<?= e($metaDescription) ?>" name="twitter:description" />
+    <meta content="<?= e($pageOgImage) ?>" name="twitter:image" />
     <link href="<?= e(resolve_image('images/brand/favicon-dpp', app_url('/images/brand/favicon-dpp.png'))) ?>" rel="icon" type="image/png" />
+<?php foreach ($pageSchemas as $schemaItem): ?>
+    <script type="application/ld+json"><?= json_encode($schemaItem, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
+<?php endforeach; ?>
 
     <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Corporate UI Sans) -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />

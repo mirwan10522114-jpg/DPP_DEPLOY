@@ -5,6 +5,25 @@ declare(strict_types=1);
 $pageTitle = 'Galeri — Dunia Pool & Pond';
 $activeNav = 'galeri';
 $showPreFooterCta = true;
+$metaDescription = 'Galeri foto hasil pengerjaan kolam renang, ruang mesin, sistem sirkulasi overflow dan skimmer, serta dokumentasi proyek lapangan Dunia Pool & Pond di Bandung Barat dan Jawa Barat.';
+$pageCanonical = 'https://www.duniapoolandpond.my.id/galeri';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'ImageGallery',
+        'name' => 'Galeri Proyek Kolam Renang Dunia Pool & Pond',
+        'description' => $metaDescription,
+        'url' => $pageCanonical,
+    ],
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => 'https://www.duniapoolandpond.my.id/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Galeri', 'item' => $pageCanonical],
+        ],
+    ],
+];
 
 $galleryImages = get_company_gallery_images();
 

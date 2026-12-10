@@ -80,7 +80,7 @@ if ($targetFile !== false && $appRoot !== false && is_file($targetFile) && strip
         exit;
     }
 
-    $safeStaticExts = ['png', 'jpg', 'jpeg', 'webp', 'gif', 'avif', 'svg', 'css', 'js', 'ico', 'woff', 'woff2', 'txt', 'pdf'];
+    $safeStaticExts = ['png', 'jpg', 'jpeg', 'webp', 'gif', 'avif', 'svg', 'css', 'js', 'ico', 'woff', 'woff2', 'txt', 'xml', 'pdf'];
     if (in_array($ext, $safeStaticExts, true)) {
         return false;
     }

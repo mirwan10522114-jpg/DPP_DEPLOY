@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "mkdir -p dist && rm -rf dist/images dist/video && cp -r images video dist/",
+  "buildCommand": "mkdir -p dist && rm -rf dist/images dist/video && cp -r images video dist/ && cp robots.txt sitemap.xml dist/",
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,

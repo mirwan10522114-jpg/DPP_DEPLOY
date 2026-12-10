@@ -5,6 +5,25 @@ declare(strict_types=1);
 $pageTitle = 'Hubungi Kami & Konsultasi Teknis — Dunia Pool & Pond';
 $activeNav = 'kontak';
 $showPreFooterCta = false;
+$metaDescription = 'Hubungi Dunia Pool & Pond di Padalarang, Bandung Barat melalui WhatsApp +62 821-1807-5560 atau formulir konsultasi teknis pembuatan, renovasi, dan pengadaan alat kolam renang.';
+$pageCanonical = 'https://www.duniapoolandpond.my.id/kontak';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'ContactPage',
+        'name' => 'Hubungi Dunia Pool & Pond',
+        'description' => $metaDescription,
+        'url' => $pageCanonical,
+    ],
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => 'https://www.duniapoolandpond.my.id/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Kontak', 'item' => $pageCanonical],
+        ],
+    ],
+];
 $mapsUrl = 'https://www.google.com/maps/place/Alat+Kolam+Renang+Bandung+Barat/data=!4m2!3m1!1s0x2e68e331a6058d93:0x6f8552486c06e786?sa=X&ved=1t:242&hl=id&ictx=111';
 
 require __DIR__ . '/../includes/head.php';

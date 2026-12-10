@@ -5,6 +5,31 @@ declare(strict_types=1);
 $pageTitle = 'Layanan Konstruksi & Sistem Sirkulasi Kolam — Dunia Pool & Pond';
 $activeNav = 'layanan';
 $showPreFooterCta = true;
+$metaDescription = '8 layanan lengkap Dunia Pool & Pond: desain dan konsultasi, konstruksi kolam renang, renovasi bocor, kalkulasi sistem sirkulasi hidrolika, filtrasi, dan perawatan air profesional.';
+$pageCanonical = 'https://www.duniapoolandpond.my.id/layanan';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'Service',
+        'name' => 'Layanan Konstruksi & Sistem Sirkulasi Kolam Renang',
+        'description' => $metaDescription,
+        'url' => $pageCanonical,
+        'provider' => [
+            '@type' => 'HomeAndConstructionBusiness',
+            'name' => 'Dunia Pool & Pond',
+            'url' => 'https://www.duniapoolandpond.my.id/',
+        ],
+        'areaServed' => 'Jawa Barat, Indonesia',
+    ],
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => 'https://www.duniapoolandpond.my.id/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Layanan', 'item' => $pageCanonical],
+        ],
+    ],
+];
 
 $services = get_all_services();
 $pumpRoomImg = resolve_image('images/layanan/ruang-mesin');

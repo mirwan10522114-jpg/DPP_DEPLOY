@@ -5,6 +5,26 @@ declare(strict_types=1);
 $pageTitle = 'Katalog 11 Kategori Peralatan & Material Kolam — Dunia Pool & Pond';
 $activeNav = 'produk';
 $showPreFooterCta = true;
+$metaDescription = 'Katalog 11 kategori peralatan dan material kolam renang resmi: pompa sirkulasi, sand filter, bahan kimia air, fitting plumbing, lampu LED, pemanas, hingga suku cadang 15 merek ternama.';
+$pageCanonical = 'https://www.duniapoolandpond.my.id/produk';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'CollectionPage',
+        'name' => 'Katalog 11 Kategori Peralatan & Material Kolam Renang',
+        'description' => $metaDescription,
+        'url' => $pageCanonical,
+        'isPartOf' => ['@type' => 'WebSite', 'name' => 'Dunia Pool & Pond', 'url' => 'https://www.duniapoolandpond.my.id/'],
+    ],
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => 'https://www.duniapoolandpond.my.id/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Katalog Produk', 'item' => $pageCanonical],
+        ],
+    ],
+];
 
 $productCategories = get_product_categories();
 $products = get_product_catalog();

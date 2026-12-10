@@ -100,3 +100,15 @@ foreach ($routes as $key => $spec) {
 
     echo sprintf("[OK] %s -> dist/%s (%d bytes)\n", $routeKey, $spec['file'], strlen($stdout));
 }
+
+foreach (['robots.txt', 'sitemap.xml'] as $staticMetaFile) {
+    $srcPath = __DIR__ . DIRECTORY_SEPARATOR . $staticMetaFile;
+    $dstPath = $distDir . DIRECTORY_SEPARATOR . $staticMetaFile;
+    if (is_file($srcPath)) {
+        if (!copy($srcPath, $dstPath)) {
+            fwrite(STDERR, "Failed copying {$staticMetaFile} to dist/\n");
+            exit(1);
+        }
+        echo sprintf("[OK] %s -> dist/%s (%d bytes)\n", $staticMetaFile, $staticMetaFile, filesize($dstPath));
+    }
+}

@@ -5,6 +5,25 @@ declare(strict_types=1);
 $pageTitle = 'Portofolio & Dokumentasi Proyek — Dunia Pool & Pond';
 $activeNav = 'proyek';
 $showPreFooterCta = true;
+$metaDescription = 'Portofolio dan dokumentasi proyek konstruksi, renovasi kebocoran, dan instalasi filtrasi kolam renang residensial, villa, hotel, dan komersial oleh Dunia Pool & Pond.';
+$pageCanonical = 'https://www.duniapoolandpond.my.id/proyek';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'CollectionPage',
+        'name' => 'Portofolio & Dokumentasi Proyek Kolam Renang',
+        'description' => $metaDescription,
+        'url' => $pageCanonical,
+    ],
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => 'https://www.duniapoolandpond.my.id/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Portofolio Proyek', 'item' => $pageCanonical],
+        ],
+    ],
+];
 
 $projects = get_featured_projects();
 $projectVideo = resolve_video('video/kolam-ts-villa-cisarua', 'video');

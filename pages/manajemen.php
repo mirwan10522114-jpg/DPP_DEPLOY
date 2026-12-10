@@ -5,6 +5,18 @@ declare(strict_types=1);
 $pageTitle = 'Manajemen Proyek, SOP & Tanya Jawab — Dunia Pool & Pond';
 $activeNav = 'manajemen';
 $showPreFooterCta = true;
+$metaDescription = 'Tahapan manajemen proyek, SOP pengecoran dan waterproofing, kontrol kualitas hidrolika, serta tanya jawab (FAQ) pembuatan dan perawatan kolam renang Dunia Pool & Pond.';
+$pageCanonical = 'https://www.duniapoolandpond.my.id/manajemen-proyek';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => 'https://www.duniapoolandpond.my.id/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Manajemen Proyek', 'item' => $pageCanonical],
+        ],
+    ],
+];
 
 $timelineSteps = get_timeline_steps();
 $faqs = get_general_faqs();

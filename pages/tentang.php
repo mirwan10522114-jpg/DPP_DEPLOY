@@ -5,6 +5,25 @@ declare(strict_types=1);
 $pageTitle = 'Tentang Kami — Dunia Pool & Pond (Sejak 1997)';
 $activeNav = 'tentang';
 $showPreFooterCta = true;
+$metaDescription = 'Profil Dunia Pool & Pond, spesialis konstruksi, hidrolika, dan pengadaan peralatan kolam renang berdiri sejak 10 Agustus 1997 di Padalarang, Kabupaten Bandung Barat.';
+$pageCanonical = 'https://www.duniapoolandpond.my.id/tentang-kami';
+$pageSchemas = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'AboutPage',
+        'name' => 'Tentang Kami Dunia Pool & Pond',
+        'description' => $metaDescription,
+        'url' => $pageCanonical,
+    ],
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => 'https://www.duniapoolandpond.my.id/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tentang Kami', 'item' => $pageCanonical],
+        ],
+    ],
+];
 
 $painPoints = get_pain_points();
 $brandLogoImg = resolve_image('images/brand/logo-dpp', app_url('/images/brand/logo-dpp.png'));
