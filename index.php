@@ -80,6 +80,10 @@ switch ($route) {
         require __DIR__ . '/pages/produk.php';
         break;
 
+    case '/checkout':
+        require __DIR__ . '/pages/checkout.php';
+        break;
+
     case '/kontak':
         require __DIR__ . '/pages/kontak.php';
         break;

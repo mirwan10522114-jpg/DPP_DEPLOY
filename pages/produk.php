@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-$pageTitle = 'Katalog 11 Kategori Peralatan & Material Kolam — Dunia Pool & Pond';
+$pageTitle = 'Katalog 11 Kategori Peralatan & Material Kolam | Dunia Pool & Pond';
 $activeNav = 'produk';
 $showPreFooterCta = true;
 $metaDescription = 'Katalog 11 kategori peralatan dan material kolam renang resmi: pompa sirkulasi, sand filter, bahan kimia air, fitting plumbing, lampu LED, pemanas, hingga suku cadang 15 merek ternama.';
@@ -29,6 +29,21 @@ $pageSchemas = [
 $productCategories = get_product_categories();
 $products = get_product_catalog();
 $brands = get_brand_catalog();
+$metaCatalog = get_meta_catalog_items();
+
+$metaProductMap = [];
+$categoryToMetaIds = [];
+foreach ($metaCatalog as $mId => $mItem) {
+    if (strpos($mId, 'DPP-PROD-') === 0) {
+        $metaProductMap[$mId] = $mItem;
+        $catKey = $mItem['category'];
+        if (!isset($categoryToMetaIds[$catKey])) {
+            $categoryToMetaIds[$catKey] = [];
+        }
+        $categoryToMetaIds[$catKey][] = $mId;
+    }
+}
+$metaProductJson = json_encode($metaProductMap, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
 require __DIR__ . '/../includes/head.php';
 require __DIR__ . '/../includes/header.php';
@@ -48,13 +63,78 @@ require __DIR__ . '/../includes/header.php';
 
     <section class="py-14 sm:py-16 bg-cream-50">
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10 space-y-10">
-            <!-- Catatan Ketersediaan -->
-            <div class="bg-white border border-[#EAE5DC] rounded-xl p-5 flex items-start gap-3.5 shadow-card-soft">
-                <span class="w-8 h-8 rounded-full bg-[#FCF9F2] border border-[#EADAB8] text-gold-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">i</span>
-                <p class="text-xs sm:text-sm text-[#4A5668] leading-relaxed">
-                    <strong class="text-navy-900" data-i18n-en="Catalog Availability Notice:" data-i18n-id="Catatan Ketersediaan Katalog:">Catatan Ketersediaan Katalog:</strong>
-                    <span data-i18n-en=" The category list and product items below represent the standard procurement structure of Dunia Pool &amp; Pond. Contact our technical team via WhatsApp (0821-1807-5560) for real-time stock checks, sizing recommendations matched to your pool volume, and official price quotes." data-i18n-id=" Daftar kategori dan contoh produk di bawah merupakan struktur standar katalog pengadaan Dunia Pool &amp; Pond. Hubungi tim teknis kami via WhatsApp (0821-1807-5560) untuk pengecekan stok terbaru, rekomendasi kapasitas sesuai kubikasi kolam, dan penawaran harga resmi."> Daftar kategori dan contoh produk di bawah merupakan struktur standar katalog pengadaan <strong class="text-navy-900">Dunia Pool &amp; Pond</strong>. Hubungi tim teknis kami via WhatsApp (<strong class="text-navy-900">0821-1807-5560</strong>) untuk pengecekan stok terbaru, rekomendasi kapasitas sesuai kubikasi kolam, dan penawaran harga resmi.</span>
-                </p>
+            <!-- Catatan Harga Konsultasi & Katalog Media Sosial -->
+            <div class="bg-white border border-[#EAE5DC] rounded-2xl p-5 sm:p-6 shadow-card-soft space-y-4">
+                <div class="flex items-start gap-3.5">
+                    <span aria-hidden="true" class="w-8 h-8 rounded-full bg-[#FCF9F2] border border-[#EADAB8] text-[#8A621F] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">i</span>
+                    <div class="space-y-2 text-xs sm:text-sm text-[#4A5668] leading-relaxed">
+                        <p>
+                            <strong class="text-navy-900" data-i18n-en="Official Consultation &amp; Pricing Notice:" data-i18n-id="Informasi Harga &amp; Konsultasi Katalog:">Informasi Harga &amp; Konsultasi Katalog:</strong>
+                            <span data-i18n-en=" All swimming pool equipment and material prices are consultation-based and confirmed directly via WhatsApp (0821-1807-5560 or 0812-2324-4631). No automatic payment is processed on this website; our technical team matches brand, capacity, and specifications to your pool requirements." data-i18n-id=" Seluruh harga produk dan peralatan kolam renang dikonsultasikan serta ditanyakan langsung melalui WhatsApp (0821-1807-5560 / 0812-2324-4631) tanpa pembayaran otomatis di website. Tim kami membantu mencocokkan merek, kapasitas, dan spesifikasi sesuai kebutuhan kolam Anda."> Seluruh harga produk dan peralatan kolam renang dikonsultasikan serta ditanyakan langsung melalui WhatsApp (<strong class="text-navy-900">0821-1807-5560</strong> / <strong class="text-navy-900">0812-2324-4631</strong>) tanpa pembayaran otomatis di website. Tim kami membantu mencocokkan merek, kapasitas, dan spesifikasi sesuai kebutuhan kolam Anda.</span>
+                        </p>
+                        <p class="px-3.5 py-2.5 rounded-lg bg-[#FCF9F2] border border-[#EADAB8] text-xs text-navy-900">
+                            <strong class="text-[#8A621F]" data-i18n-en="From Instagram / Facebook Catalog:" data-i18n-id="Pengunjung dari Katalog Instagram / Facebook:">Pengunjung dari Katalog Instagram / Facebook:</strong>
+                            <span data-i18n-en=" Prices displayed on social media are temporary placeholder figures; official pricing is always confirmed directly via WhatsApp chat." data-i18n-id=" Angka harga yang tampil di Katalog media sosial adalah tampilan sementara. Penawaran harga resmi selalu dikonfirmasi langsung lewat chat WhatsApp."> Angka harga yang tampil di Katalog media sosial adalah tampilan sementara. Penawaran harga resmi selalu dikonfirmasi langsung lewat chat WhatsApp.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-[#F0ECE2] flex flex-wrap items-center gap-3">
+                    <a
+                        class="inline-flex items-center justify-center gap-2 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs px-4 min-h-[44px] rounded-md transition-colors"
+                        href="<?= e(dpp_wa_catalog_url('Halo Dunia Pool & Pond, saya ingin menanyakan harga resmi peralatan kolam renang dari katalog.')) ?>"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                    >
+                        <span>WhatsApp Katalog: 0812-2324-4631</span>
+                        <?= render_icon('whatsapp-chat', 'w-4 h-4 shrink-0') ?>
+                    </a>
+                    <a
+                        class="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-700 text-white font-semibold text-xs px-4 min-h-[44px] rounded-md transition-colors"
+                        href="<?= e(dpp_wa_url('Halo Dunia Pool & Pond, saya ingin konsultasi spesifikasi & tanya harga peralatan kolam renang.')) ?>"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                    >
+                        <span>WhatsApp Teknis: 0821-1807-5560</span>
+                        <?= render_icon('whatsapp-chat', 'w-4 h-4 text-gold-400 shrink-0') ?>
+                    </a>
+                    <a
+                        class="inline-flex items-center justify-center gap-2 bg-cream-50 hover:bg-cream-100 border border-[#D8D0C0] text-navy-900 font-semibold text-xs px-4 min-h-[44px] rounded-md transition-colors"
+                        href="<?= e(app_url('/checkout')) ?>"
+                    >
+                        <span data-i18n-en="Open Consultation Summary" data-i18n-id="Buka Ringkasan Konsultasi">Buka Ringkasan Konsultasi</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contextual Highlight Banner when opened via #DPP-PROD-XX or ?item=DPP-PROD-XX -->
+            <div class="hidden bg-navy-900 text-white border border-gold-400/40 rounded-2xl p-5 sm:p-6 shadow-card-hover flex flex-col md:flex-row md:items-center justify-between gap-4" id="meta-item-banner" role="region" aria-label="Item Katalog Terpilih">
+                <div class="space-y-1.5">
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <span class="px-2 py-0.5 rounded bg-gold-400/15 border border-gold-400/45 font-mono font-bold text-gold-300" id="meta-item-code"></span>
+                        <span class="text-white/75">Item Katalog Meta</span>
+                    </div>
+                    <h2 class="font-serif text-lg sm:text-xl font-semibold text-white" id="meta-item-name"></h2>
+                    <p class="text-xs text-white/80">Harga resmi menyesuaikan merek dan spesifikasi kolam. Silakan lanjut ke ringkasan konsultasi atau chat WhatsApp langsung.</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                    <a
+                        class="inline-flex items-center justify-center gap-2 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs px-4 min-h-[44px] rounded-md transition-colors"
+                        href="<?= e(app_url('/checkout')) ?>"
+                        id="meta-item-checkout-link"
+                    >
+                        <span>Konsultasi Item Ini</span>
+                    </a>
+                    <a
+                        class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-xs px-4 min-h-[44px] rounded-md transition-colors"
+                        href="<?= e(dpp_wa_catalog_url()) ?>"
+                        id="meta-item-wa-link"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                    >
+                        <span>Tanya Harga via WhatsApp</span>
+                        <?= render_icon('whatsapp-chat', 'w-4 h-4 text-gold-400 shrink-0') ?>
+                    </a>
+                </div>
             </div>
 
             <!-- Toolbar Pencarian & Penyaringan -->
@@ -116,17 +196,24 @@ require __DIR__ . '/../includes/header.php';
                 </div>
             </div>
 
+            <!-- Anchor Umum Katalog Peralatan (DPP-PROD-01) -->
+            <span aria-hidden="true" class="block h-0 scroll-mt-28" id="DPP-PROD-01"></span>
+
             <!-- Grid 11 Kategori Produk Lengkap -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="product-grid">
                 <?php foreach ($products as $prod): ?>
                     <?php
                     $waUrl = dpp_wa_url($prod['wa_text']);
+                    $cardMetaIds = $categoryToMetaIds[$prod['category']] ?? [];
+                    $primaryMetaId = $cardMetaIds[0] ?? 'DPP-PROD-01';
+                    $checkoutCardUrl = app_url('/checkout?products=' . rawurlencode($primaryMetaId . ':1'));
                     $searchIndex = strtolower(implode(' ', [
                         $prod['title'],
                         $prod['title_en'],
                         $prod['category_id'],
                         $prod['category_en'],
                         $prod['brands'],
+                        implode(' ', $cardMetaIds),
                         implode(' ', $prod['subcategories']),
                         implode(' ', $prod['subcategories_en'] ?? []),
                         $prod['desc'],
@@ -136,11 +223,15 @@ require __DIR__ . '/../includes/header.php';
                     ]));
                     ?>
                     <article
-                        class="product-card bg-white border border-[#EAE5DC] hover:border-gold-400 rounded-2xl overflow-hidden shadow-card-soft hover:shadow-card-hover transition-all duration-200 flex flex-col justify-between"
+                        class="product-card relative bg-white border border-[#EAE5DC] hover:border-gold-400 rounded-2xl overflow-hidden shadow-card-soft hover:shadow-card-hover transition-all duration-200 flex flex-col justify-between scroll-mt-28"
                         data-category="<?= e($prod['category']) ?>"
+                        data-meta-ids="<?= e(implode(',', $cardMetaIds)) ?>"
                         data-search="<?= e($searchIndex) ?>"
                         id="<?= e($prod['category']) ?>"
                     >
+                        <?php foreach ($cardMetaIds as $anchorMetaId): ?>
+                            <span aria-hidden="true" class="sr-only scroll-mt-28" id="<?= e($anchorMetaId) ?>"></span>
+                        <?php endforeach; ?>
                         <div>
                             <!-- Foto Produk Latar Putih -->
                             <div class="relative w-full aspect-[4/3] bg-white border-b border-[#F0ECE2] p-3 flex items-center justify-center overflow-hidden group">
@@ -208,18 +299,30 @@ require __DIR__ . '/../includes/header.php';
 
                         <!-- Harga & CTA WhatsApp -->
                         <div class="p-6 pt-0 space-y-2.5">
-                            <div class="flex items-center justify-between gap-2 text-xs border-t border-[#F0ECE2] pt-3 pb-1 text-[#5D697A]">
-                                <span class="font-bold text-navy-900" data-i18n-en="Price Info:" data-i18n-id="Info Harga:">Info Harga:</span>
-                                <span class="text-right" data-i18n-en="<?= e($prod['price_label_en'] ?? $prod['price_label']) ?>" data-i18n-id="<?= e($prod['price_label']) ?>"><?= e($prod['price_label']) ?></span>
+                            <div class="border-t border-[#F0ECE2] pt-3 pb-1 space-y-1 text-xs text-[#4A5668]">
+                                <div class="flex items-start justify-between gap-2">
+                                    <span class="font-bold text-navy-900 shrink-0" data-i18n-en="Price Info:" data-i18n-id="Info Harga:">Info Harga:</span>
+                                    <span class="text-right font-medium text-navy-900" data-i18n-en="<?= e($prod['price_label_en'] ?? $prod['price_label']) ?>" data-i18n-id="<?= e($prod['price_label']) ?>"><?= e($prod['price_label']) ?></span>
+                                </div>
+                                <p class="text-[11px] text-[#4A5668]" data-i18n-en="Prices are consulted and quoted directly via WhatsApp (0821-1807-5560 / 0812-2324-4631)." data-i18n-id="Harga dikonsultasikan &amp; ditanyakan langsung via WhatsApp (0821-1807-5560 / 0812-2324-4631).">
+                                    Harga dikonsultasikan &amp; ditanyakan langsung via WhatsApp (0821-1807-5560 / 0812-2324-4631).
+                                </p>
                             </div>
                             <a
-                                class="w-full h-11 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs sm:text-[13px] rounded-md flex items-center justify-center gap-2 shadow-sm transition-colors"
+                                class="w-full min-h-[44px] bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs sm:text-[13px] rounded-md flex items-center justify-center gap-2 shadow-sm transition-colors"
+                                data-meta-id="<?= e($primaryMetaId) ?>"
                                 href="<?= e($waUrl) ?>"
                                 rel="noopener noreferrer"
                                 target="_blank"
                             >
                                 <span data-i18n-en="Inquire Price via WhatsApp" data-i18n-id="Tanya Harga via WhatsApp">Tanya Harga via WhatsApp</span>
                                 <?= render_icon('whatsapp-chat', 'w-4 h-4') ?>
+                            </a>
+                            <a
+                                class="w-full min-h-[44px] bg-cream-50 hover:bg-cream-100 border border-[#E6DFD1] text-navy-900 font-semibold text-xs rounded-md flex items-center justify-center gap-1.5 transition-colors"
+                                href="<?= e($checkoutCardUrl) ?>"
+                            >
+                                <span data-i18n-en="Add to Consultation Summary" data-i18n-id="Ringkas &amp; Konsultasikan di /checkout">Ringkas &amp; Konsultasikan di /checkout</span>
                             </a>
                         </div>
                     </article>
@@ -250,8 +353,8 @@ require __DIR__ . '/../includes/header.php';
                     </p>
                 </div>
                 <?= render_brand_logo_grid($brands) ?>
-                <p class="text-xs text-[#7A8596] mt-5" data-i18n-en="*Equipment selection and availability vary by series. Contact +62 821-1807-5560 for stock confirmation and part numbers." data-i18n-id="*Pilihan dan ketersediaan menyesuaikan tipe produk. Hubungi 0821-1807-5560 untuk konfirmasi stok dan nomor part suku cadang.">
-                    *Pilihan dan ketersediaan menyesuaikan tipe produk. Hubungi 0821-1807-5560 untuk konfirmasi stok dan nomor part suku cadang.
+                <p class="text-xs text-[#4A5668] mt-5" data-i18n-en="*Equipment selection and specifications vary by series and pool requirements. Contact WhatsApp 0821-1807-5560 or 0812-2324-4631 for official pricing and part consultation." data-i18n-id="*Pilihan merek, spesifikasi, dan penawaran harga resmi menyesuaikan tipe produk serta kebutuhan kolam. Hubungi WhatsApp 0821-1807-5560 atau 0812-2324-4631 untuk konsultasi langsung.">
+                    *Pilihan merek, spesifikasi, dan penawaran harga resmi menyesuaikan tipe produk serta kebutuhan kolam. Hubungi WhatsApp 0821-1807-5560 atau 0812-2324-4631 untuk konsultasi langsung.
                 </p>
             </div>
         </div>
@@ -259,9 +362,11 @@ require __DIR__ . '/../includes/header.php';
 </main>
 
 <?php
-$pageScripts = <<<'HTML'
+$pageScripts = '<script id="meta-product-data" type="application/json">' . $metaProductJson . '</script>' . <<<'HTML'
 <script>
     document.addEventListener('DOMContentLoaded', () => {
+        const metaEl = document.getElementById('meta-product-data');
+        const META_PRODUCTS = metaEl ? JSON.parse(metaEl.textContent || '{}') : {};
         const searchInput = document.getElementById('catalog-search');
         const categorySelect = document.getElementById('category-select');
         const pills = document.querySelectorAll('.category-pill');
@@ -269,6 +374,11 @@ $pageScripts = <<<'HTML'
         const counterText = document.getElementById('result-counter');
         const emptyState = document.getElementById('empty-state');
         const resetBtn = document.getElementById('reset-filter-btn');
+        const metaBanner = document.getElementById('meta-item-banner');
+        const metaCodeEl = document.getElementById('meta-item-code');
+        const metaNameEl = document.getElementById('meta-item-name');
+        const metaCheckoutLink = document.getElementById('meta-item-checkout-link');
+        const metaWaLink = document.getElementById('meta-item-wa-link');
 
         const legacyMap = {
             'lampu': 'lighting',
@@ -318,13 +428,35 @@ $pageScripts = <<<'HTML'
             if (visibleCount > 0) {
                 emptyState.classList.add('hidden');
                 counterText.textContent = isEn()
-                    ? `Showing ${visibleCount} of ${cards.length} main product categories`
-                    : `Menampilkan ${visibleCount} dari ${cards.length} kategori produk utama`;
+                    ? ('Showing ' + visibleCount + ' of ' + cards.length + ' main product categories')
+                    : ('Menampilkan ' + visibleCount + ' dari ' + cards.length + ' kategori produk utama');
             } else {
                 emptyState.classList.remove('hidden');
                 counterText.textContent = isEn()
                     ? 'No products or subcategories matched your search criteria'
                     : 'Tidak ada produk atau subkategori yang sesuai kriteria pencarian';
+            }
+        }
+
+        function showMetaBanner(metaId) {
+            const item = META_PRODUCTS[metaId];
+            if (!item || !metaBanner) {
+                metaBanner?.classList.add('hidden');
+                return;
+            }
+            metaCodeEl.textContent = item.id;
+            metaNameEl.textContent = item.name;
+            metaCheckoutLink.href = '/checkout?products=' + encodeURIComponent(item.id + ':1');
+            const waMsg = 'Halo Dunia Pool & Pond, saya ingin konsultasi dan menanyakan harga resmi untuk [' + item.id + '] ' + item.name + '.';
+            metaWaLink.href = 'https://wa.me/6281223244631?text=' + encodeURIComponent(waMsg);
+            metaBanner.classList.remove('hidden');
+
+            if (typeof window.fbq === 'function') {
+                window.fbq('track', 'ViewContent', {
+                    content_ids: [item.id],
+                    content_name: item.name,
+                    content_type: 'product'
+                });
             }
         }
 
@@ -337,10 +469,10 @@ $pageScripts = <<<'HTML'
             setActivePill(targetVal);
             filterProducts();
 
-            if (shouldScroll && targetVal !== 'all') {
-                const grid = document.getElementById('product-grid');
-                if (grid) {
-                    const y = grid.getBoundingClientRect().top + window.scrollY - 105;
+            if (shouldScroll) {
+                const targetEl = (targetVal !== 'all' ? document.getElementById(targetVal) : null) || document.getElementById('product-grid');
+                if (targetEl) {
+                    const y = targetEl.getBoundingClientRect().top + window.scrollY - 105;
                     window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
                 }
             }
@@ -348,33 +480,59 @@ $pageScripts = <<<'HTML'
 
         searchInput.addEventListener('input', filterProducts);
         categorySelect.addEventListener('change', () => {
+            metaBanner?.classList.add('hidden');
             setActivePill(categorySelect.value);
             filterProducts();
         });
 
         pills.forEach(pill => {
-            pill.addEventListener('click', () => applyCategoryFilter(pill.getAttribute('data-filter')));
+            pill.addEventListener('click', () => {
+                metaBanner?.classList.add('hidden');
+                applyCategoryFilter(pill.getAttribute('data-filter'));
+            });
         });
 
         window.resetAllFilters = function () {
             searchInput.value = '';
+            metaBanner?.classList.add('hidden');
             applyCategoryFilter('all');
-            if (window.location.hash) {
-                history.replaceState(null, '', window.location.pathname + window.location.search);
+            if (window.location.hash || window.location.search) {
+                history.replaceState(null, '', window.location.pathname);
             }
         };
 
         resetBtn.addEventListener('click', window.resetAllFilters);
 
-        function applyHashFilter() {
-            const paramCat = new URLSearchParams(window.location.search).get('kategori') || '';
-            const hash = (window.location.hash.replace('#', '') || paramCat).toLowerCase();
-            if (!hash) return;
-            applyCategoryFilter(hash, true);
+        function applyRouteTarget() {
+            const qs = new URLSearchParams(window.location.search);
+            const paramItem = (qs.get('item') || '').trim().toUpperCase();
+            const rawHash = window.location.hash.replace('#', '').trim();
+            const upperHash = rawHash.toUpperCase();
+
+            const metaId = META_PRODUCTS[paramItem]
+                ? paramItem
+                : (META_PRODUCTS[upperHash] ? upperHash : '');
+
+            if (metaId) {
+                const metaItem = META_PRODUCTS[metaId];
+                showMetaBanner(metaId);
+                applyCategoryFilter(metaItem.category, false);
+                if (metaBanner) {
+                    const y = metaBanner.getBoundingClientRect().top + window.scrollY - 100;
+                    window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+                }
+                return;
+            }
+
+            metaBanner?.classList.add('hidden');
+            const paramCat = (qs.get('kategori') || '').trim();
+            const hashCat = (rawHash || paramCat).toLowerCase();
+            if (!hashCat) return;
+            applyCategoryFilter(hashCat, true);
         }
 
-        applyHashFilter();
-        window.addEventListener('hashchange', applyHashFilter);
+        applyRouteTarget();
+        window.addEventListener('hashchange', applyRouteTarget);
 
         // Update dynamic strings when language is switched
         window.addEventListener('dpp:langchange', () => {

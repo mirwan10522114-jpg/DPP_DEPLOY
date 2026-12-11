@@ -662,8 +662,8 @@ require __DIR__ . '/../includes/header.php';
                         <span class="font-serif text-lg font-bold text-gold-400 shrink-0">01</span>
                         <div>
                             <h3 class="font-sans font-bold text-sm sm:text-base text-white" data-i18n-en="Hydrostatic Pressure Test (2.5-3.0 Bar)" data-i18n-id="Uji Tekan Pipa Hydrostatic (2,5-3,0 Bar)">Uji Tekan Pipa Hydrostatic (2,5-3,0 Bar)</h3>
-                            <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed mt-1" data-i18n-en="All Class AW PVC circulation lines are pressure-tested for 24-48 hours before concrete pouring to prevent hidden underground pipe leaks." data-i18n-id="Seluruh pipa PVC kelas AW diuji tekan 24-48 jam sebelum pengecoran struktur untuk mencegah kebocoran tersembunyi di bawah beton.">
-                                Seluruh pipa PVC kelas AW diuji tekan 24-48 jam sebelum pengecoran struktur untuk mencegah kebocoran tersembunyi di bawah beton.
+                            <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed mt-1" data-i18n-en="All Class AW PVC circulation lines are pressure-tested for 24-48 hours before structural pouring to prevent hidden underground pipe leaks." data-i18n-id="Seluruh pipa PVC kelas AW diuji tekan 24-48 jam sebelum pengecoran struktur untuk mencegah kebocoran tersembunyi di bawah struktur kolam.">
+                                Seluruh pipa PVC kelas AW diuji tekan 24-48 jam sebelum pengecoran struktur untuk mencegah kebocoran tersembunyi di bawah struktur kolam.
                             </p>
                         </div>
                     </div>

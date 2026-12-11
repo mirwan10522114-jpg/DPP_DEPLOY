@@ -155,6 +155,218 @@ function dpp_wa_url(string $message = ''): string
 }
 
 /**
+ * Nomor WhatsApp Katalog & Penjualan Dunia Pool & Pond (Meta Commerce).
+ */
+function dpp_wa_catalog_url(string $message = ''): string
+{
+    $base = 'https://wa.me/6281223244631';
+    if ($message === '') {
+        return $base;
+    }
+    return $base . '?text=' . rawurlencode($message);
+}
+
+/**
+ * Pemetaan resmi 21 ID Katalog Meta Commerce Manager (12 Produk Fisik + 9 Layanan & Jasa).
+ *
+ * @return array<string, array<string, string>>
+ */
+function get_meta_catalog_items(): array
+{
+    return [
+        'DPP-PROD-01' => [
+            'id'       => 'DPP-PROD-01',
+            'name'     => 'Pool Equipment - Peralatan Kolam Renang Lengkap',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'all',
+            'href'     => app_url('/produk#DPP-PROD-01'),
+            'img'      => resolve_image('images/layanan/05-instalasi-peralatan'),
+        ],
+        'DPP-PROD-02' => [
+            'id'       => 'DPP-PROD-02',
+            'name'     => 'Pompa Kolam Renang (Hayward, Pentair, Emaux, AstralPool, DAB, Waterco)',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'pompa',
+            'href'     => app_url('/produk#DPP-PROD-02'),
+            'img'      => resolve_image('images/produk/kat-01-pompa-kolam'),
+        ],
+        'DPP-PROD-03' => [
+            'id'       => 'DPP-PROD-03',
+            'name'     => 'Filter Kolam Renang (Hayward, Pentair, Emaux, AstralPool, DAB, Venezia)',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'filter',
+            'href'     => app_url('/produk#DPP-PROD-03'),
+            'img'      => resolve_image('images/produk/kat-02-filter-kolam'),
+        ],
+        'DPP-PROD-04' => [
+            'id'       => 'DPP-PROD-04',
+            'name'     => 'Penjernih Air Kolam Renang Original Viper Pool',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'chemical',
+            'href'     => app_url('/produk#DPP-PROD-04'),
+            'img'      => resolve_image('images/produk/kat-04-bahan-kimia'),
+        ],
+        'DPP-PROD-05' => [
+            'id'       => 'DPP-PROD-05',
+            'name'     => 'Paket Produk Water Treatment & Chemical Kolam Renang',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'treatment',
+            'href'     => app_url('/produk#DPP-PROD-05'),
+            'img'      => resolve_image('images/produk/kat-07-pengolahan-air'),
+        ],
+        'DPP-PROD-06' => [
+            'id'       => 'DPP-PROD-06',
+            'name'     => 'Pool Chemicals - Bahan Kimia Perawatan Air Kolam Viper Pool',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'chemical',
+            'href'     => app_url('/produk#DPP-PROD-06'),
+            'img'      => resolve_image('images/produk/kat-04-bahan-kimia'),
+        ],
+        'DPP-PROD-07' => [
+            'id'       => 'DPP-PROD-07',
+            'name'     => 'Inlet Fitting Kolam Renang - Komponen Distribusi Air',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'fittings',
+            'href'     => app_url('/produk#DPP-PROD-07'),
+            'img'      => resolve_image('images/produk/kat-05-fitting-plumbing'),
+        ],
+        'DPP-PROD-08' => [
+            'id'       => 'DPP-PROD-08',
+            'name'     => 'Skimmer Box Kolam Renang (Emaux, Hayward, Boost)',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'fittings',
+            'href'     => app_url('/produk#DPP-PROD-08'),
+            'img'      => resolve_image('images/produk/kat-05-fitting-plumbing'),
+        ],
+        'DPP-PROD-09' => [
+            'id'       => 'DPP-PROD-09',
+            'name'     => 'Lampu Kolam Renang LED (Hayward, Pentair, Emaux, AstralPool)',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'lighting',
+            'href'     => app_url('/produk#DPP-PROD-09'),
+            'img'      => resolve_image('images/produk/kat-06-lampu-kolam'),
+        ],
+        'DPP-PROD-10' => [
+            'id'       => 'DPP-PROD-10',
+            'name'     => 'Pool Cleaning Kit - Paket Lengkap Alat Perawatan Kolam Renang',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'cleaner',
+            'href'     => app_url('/produk#DPP-PROD-10'),
+            'img'      => resolve_image('images/produk/kat-03-peralatan-pembersih'),
+        ],
+        'DPP-PROD-11' => [
+            'id'       => 'DPP-PROD-11',
+            'name'     => 'Mosaic Tile Kolam Renang (Roman, Roman Granit, Atena, Mass, Venus)',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'finishing',
+            'href'     => app_url('/produk#DPP-PROD-11'),
+            'img'      => resolve_image('images/produk/kat-10-finishing-waterproofing'),
+        ],
+        'DPP-PROD-12' => [
+            'id'       => 'DPP-PROD-12',
+            'name'     => 'Lane Divider Kolam Renang - Pembatas Lintasan Renang',
+            'type'     => 'Produk Fisik',
+            'type_en'  => 'Physical Product',
+            'category' => 'accessories',
+            'href'     => app_url('/produk#DPP-PROD-12'),
+            'img'      => resolve_image('images/produk/kat-08-aksesori-kolam'),
+        ],
+        'DPP-JASA-01' => [
+            'id'       => 'DPP-JASA-01',
+            'name'     => 'Solusi Kolam Renang Profesional Sejak 1997',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan'),
+            'img'      => resolve_image('images/hero/kolam-villa'),
+        ],
+        'DPP-JASA-02' => [
+            'id'       => 'DPP-JASA-02',
+            'name'     => 'Jasa Desain & Konsultasi Kolam Renang',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#desain-konsultasi'),
+            'img'      => resolve_image('images/layanan/01-desain-konsultasi'),
+        ],
+        'DPP-JASA-03' => [
+            'id'       => 'DPP-JASA-03',
+            'name'     => 'Jasa Konstruksi Kolam Renang Profesional',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#konstruksi-kolam'),
+            'img'      => resolve_image('images/layanan/02-konstruksi-kolam'),
+        ],
+        'DPP-JASA-04' => [
+            'id'       => 'DPP-JASA-04',
+            'name'     => 'Jasa Renovasi & Perbaikan Kolam Renang',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#renovasi-perbaikan'),
+            'img'      => resolve_image('images/layanan/03-renovasi-perbaikan'),
+        ],
+        'DPP-JASA-05' => [
+            'id'       => 'DPP-JASA-05',
+            'name'     => 'Jasa Sistem Sirkulasi & Filtrasi Kolam Renang',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#sirkulasi-filtrasi'),
+            'img'      => resolve_image('images/layanan/04-sirkulasi-filtrasi'),
+        ],
+        'DPP-JASA-06' => [
+            'id'       => 'DPP-JASA-06',
+            'name'     => 'Jasa Instalasi Peralatan Kolam Renang',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#instalasi-peralatan'),
+            'img'      => resolve_image('images/layanan/05-instalasi-peralatan'),
+        ],
+        'DPP-JASA-07' => [
+            'id'       => 'DPP-JASA-07',
+            'name'     => 'Jasa Perawatan Berkala Kolam Renang',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#perawatan-kolam'),
+            'img'      => resolve_image('images/layanan/06-perawatan-kolam'),
+        ],
+        'DPP-JASA-08' => [
+            'id'       => 'DPP-JASA-08',
+            'name'     => 'Jasa Water Treatment & Penjernih Air Kolam',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#pengolahan-air'),
+            'img'      => resolve_image('images/layanan/07-pengolahan-air'),
+        ],
+        'DPP-JASA-09' => [
+            'id'       => 'DPP-JASA-09',
+            'name'     => 'Layanan After-Sales & Dukungan Teknis Kolam Renang',
+            'type'     => 'Layanan & Jasa',
+            'type_en'  => 'Service',
+            'category' => 'layanan',
+            'href'     => app_url('/layanan#purna-jual'),
+            'img'      => resolve_image('images/layanan/08-purna-jual'),
+        ],
+    ];
+}
+
+/**
  * Render identitas brand DUNIA POOL & POND selaras UI Navy & Gold.
  * Di Header tampil murni tipografi bersih tanpa gambar logo; di Footer menampilkan logo resmi dpp.
  */

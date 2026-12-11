@@ -16,6 +16,7 @@ $routes = [
     'galeri'            => ['file' => 'galeri.html', 'page' => '/pages/galeri.php'],
     'manajemen-proyek'  => ['file' => 'manajemen-proyek.html', 'page' => '/pages/manajemen.php'],
     'produk'            => ['file' => 'produk.html', 'page' => '/pages/produk.php'],
+    'checkout'          => ['file' => 'checkout.html', 'page' => '/pages/checkout.php'],
     'kontak'            => ['file' => 'kontak.html', 'page' => '/pages/kontak.php'],
     'kebijakan-privasi' => ['file' => 'kebijakan-privasi.html', 'page' => '/pages/legal.php', 'legalMode' => 'privacy'],
     'ketentuan-layanan' => ['file' => 'ketentuan-layanan.html', 'page' => '/pages/legal.php', 'legalMode' => 'terms'],
