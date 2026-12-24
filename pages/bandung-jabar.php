@@ -295,7 +295,7 @@ require __DIR__ . '/../includes/header.php';
                     </p>
 
                     <h1
-                        class="font-serif font-semibold text-[30px] sm:text-4xl lg:text-[46px] text-white leading-[1.15] tracking-tight"
+                        class="font-display font-semibold text-[30px] sm:text-4xl lg:text-[46px] text-white leading-[1.15] tracking-tight"
                         data-i18n-en="Swimming Pool Construction &amp; Renovation Specialist in Bandung &amp; West Java"
                         data-i18n-id="Jasa Pembuatan &amp; Renovasi Kolam Renang Bandung &amp; Jawa Barat"
                     >
@@ -387,7 +387,7 @@ require __DIR__ . '/../includes/header.php';
                         LINGKUP PENGERJAAN
                     </p>
                     <h2
-                        class="font-serif font-semibold text-2xl sm:text-3xl lg:text-[34px] text-navy-900 leading-tight"
+                        class="font-display font-semibold text-2xl sm:text-3xl lg:text-[34px] text-navy-900 leading-tight"
                         data-i18n-en="One Local Engineering Team from Excavation to Water Clarity"
                         data-i18n-id="Satu Tim Teknis Lokal dari Galian Tanah hingga Air Siap Pakai"
                     >
@@ -431,10 +431,10 @@ require __DIR__ . '/../includes/header.php';
                     <?php foreach ($coreServices as $svc): ?>
                         <article class="py-6 sm:py-7 first:pt-2 space-y-3">
                             <div class="flex items-start gap-4">
-                                <span class="font-serif text-xl sm:text-2xl font-bold text-[#8A621F] leading-none pt-1 shrink-0"><?= e($svc['num']) ?></span>
+                                <span class="font-display text-xl sm:text-2xl font-bold text-[#8A621F] leading-none pt-1 shrink-0"><?= e($svc['num']) ?></span>
                                 <div class="space-y-2.5 flex-1 min-w-0">
                                     <h3
-                                        class="font-serif text-xl sm:text-[22px] font-semibold text-navy-900 leading-snug"
+                                        class="font-display text-xl sm:text-[22px] font-semibold text-navy-900 leading-snug"
                                         data-i18n-en="<?= e($svc['title_en']) ?>"
                                         data-i18n-id="<?= e($svc['title']) ?>"
                                     >
@@ -495,7 +495,7 @@ require __DIR__ . '/../includes/header.php';
                         DOKUMENTASI LAPANGAN
                     </p>
                     <h2
-                        class="font-serif font-semibold text-2xl sm:text-3xl lg:text-[34px] text-navy-900 leading-tight"
+                        class="font-display font-semibold text-2xl sm:text-3xl lg:text-[34px] text-navy-900 leading-tight"
                         data-i18n-en="Completed Projects Across Bandung &amp; West Java"
                         data-i18n-id="Proyek Kolam Renang yang Dikerjakan di Bandung &amp; Jawa Barat"
                     >
@@ -536,7 +536,7 @@ require __DIR__ . '/../includes/header.php';
                         <span class="text-[#4A5668]" data-i18n-en="Skimmer Box System" data-i18n-id="Sistem Skimmer Box">Sistem Skimmer Box</span>
                     </div>
                     <h3
-                        class="font-serif text-2xl font-semibold text-navy-900 leading-snug"
+                        class="font-display text-2xl font-semibold text-navy-900 leading-snug"
                         data-i18n-en="Curved Residential Swimming Pool Optimized for a Compact Courtyard"
                         data-i18n-id="Kolam Renang Lengkung Residensial untuk Halaman Rumah Kompak"
                     >
@@ -582,7 +582,7 @@ require __DIR__ . '/../includes/header.php';
                                 <p class="text-xs font-bold text-[#8A621F]" data-i18n-en="<?= e($proj['location_en']) ?>" data-i18n-id="<?= e($proj['location']) ?>">
                                     <?= e($proj['location']) ?>
                                 </p>
-                                <h3 class="font-serif text-lg font-semibold text-navy-900 leading-snug" data-i18n-en="<?= e($proj['title_en']) ?>" data-i18n-id="<?= e($proj['title']) ?>">
+                                <h3 class="font-display text-lg font-semibold text-navy-900 leading-snug" data-i18n-en="<?= e($proj['title_en']) ?>" data-i18n-id="<?= e($proj['title']) ?>">
                                     <?= e($proj['title']) ?>
                                 </h3>
                                 <p class="text-xs sm:text-[13px] text-[#4A5668] leading-relaxed" data-i18n-en="<?= e($proj['summary_en']) ?>" data-i18n-id="<?= e($proj['summary']) ?>">
@@ -612,7 +612,7 @@ require __DIR__ . '/../includes/header.php';
                     JANGKAUAN WILAYAH LAYANAN
                 </p>
                 <h2
-                    class="font-serif font-semibold text-2xl sm:text-3xl text-white leading-tight"
+                    class="font-display font-semibold text-2xl sm:text-3xl text-white leading-tight"
                     data-i18n-en="Active Field Coverage Across Greater Bandung &amp; West Java"
                     data-i18n-id="Cakupan Survei &amp; Pengerjaan Aktif di Bandung Raya dan Jawa Barat"
                 >
@@ -628,7 +628,7 @@ require __DIR__ . '/../includes/header.php';
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                     <div class="p-5 rounded-xl bg-navy-850 border border-white/10 space-y-2.5">
-                        <h3 class="font-serif text-lg font-semibold text-gold-400" data-i18n-en="Greater Bandung" data-i18n-id="Bandung Raya">Bandung Raya</h3>
+                        <h3 class="font-display text-lg font-semibold text-gold-400" data-i18n-en="Greater Bandung" data-i18n-id="Bandung Raya">Bandung Raya</h3>
                         <ul class="space-y-1.5 text-xs sm:text-[13px] text-white/85">
                             <li>Kota Bandung (Dago, Dago Pakar, Ciumbuleuit, Setiabudi, Pajajaran, Buah Batu, Cijagra)</li>
                             <li>Bandung Barat (Padalarang, Kota Baru Parahyangan, Lembang, Parongpong, Cihideung)</li>
@@ -637,7 +637,7 @@ require __DIR__ . '/../includes/header.php';
                         </ul>
                     </div>
                     <div class="p-5 rounded-xl bg-navy-850 border border-white/10 space-y-2.5">
-                        <h3 class="font-serif text-lg font-semibold text-gold-400" data-i18n-en="West Java &amp; Intercity" data-i18n-id="Jawa Barat &amp; Antar Kota">Jawa Barat &amp; Antar Kota</h3>
+                        <h3 class="font-display text-lg font-semibold text-gold-400" data-i18n-en="West Java &amp; Intercity" data-i18n-id="Jawa Barat &amp; Antar Kota">Jawa Barat &amp; Antar Kota</h3>
                         <ul class="space-y-1.5 text-xs sm:text-[13px] text-white/85">
                             <li>Purwakarta &amp; Subang (villa, resort, dan hotel komersial)</li>
                             <li>Garut, Sumedang, Tasikmalaya, Cirebon &amp; Pangandaran</li>
@@ -659,7 +659,7 @@ require __DIR__ . '/../includes/header.php';
                 </p>
                 <div class="space-y-3.5">
                     <div class="p-5 rounded-xl bg-white/[0.04] border border-white/12 flex items-start gap-4">
-                        <span class="font-serif text-lg font-bold text-gold-400 shrink-0">01</span>
+                        <span class="font-display text-lg font-bold text-gold-400 shrink-0">01</span>
                         <div>
                             <h3 class="font-sans font-bold text-sm sm:text-base text-white" data-i18n-en="Hydrostatic Pressure Test (2.5-3.0 Bar)" data-i18n-id="Uji Tekan Pipa Hydrostatic (2,5-3,0 Bar)">Uji Tekan Pipa Hydrostatic (2,5-3,0 Bar)</h3>
                             <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed mt-1" data-i18n-en="All Class AW PVC circulation lines are pressure-tested for 24-48 hours before structural pouring to prevent hidden underground pipe leaks." data-i18n-id="Seluruh pipa PVC kelas AW diuji tekan 24-48 jam sebelum pengecoran struktur untuk mencegah kebocoran tersembunyi di bawah struktur kolam.">
@@ -668,7 +668,7 @@ require __DIR__ . '/../includes/header.php';
                         </div>
                     </div>
                     <div class="p-5 rounded-xl bg-white/[0.04] border border-white/12 flex items-start gap-4">
-                        <span class="font-serif text-lg font-bold text-gold-400 shrink-0">02</span>
+                        <span class="font-display text-lg font-bold text-gold-400 shrink-0">02</span>
                         <div>
                             <h3 class="font-sans font-bold text-sm sm:text-base text-white" data-i18n-en="4-6 Hour Turnover Rate &amp; TDH Sizing" data-i18n-id="Kalkulasi Turnover 4-6 Jam &amp; TDH Pompa">Kalkulasi Turnover 4-6 Jam &amp; TDH Pompa</h3>
                             <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed mt-1" data-i18n-en="Pump capacity (HP) and sand filter diameter are matched mathematically to total pool volume and piping friction loss so electricity stays efficient." data-i18n-id="Kapasitas pompa dan diameter tabung sand filter dihitung sesuai kubikasi air kolam dan hambatan pipa agar filtrasi jernih dan listrik efisien.">
@@ -677,7 +677,7 @@ require __DIR__ . '/../includes/header.php';
                         </div>
                     </div>
                     <div class="p-5 rounded-xl bg-white/[0.04] border border-white/12 flex items-start gap-4">
-                        <span class="font-serif text-lg font-bold text-gold-400 shrink-0">03</span>
+                        <span class="font-display text-lg font-bold text-gold-400 shrink-0">03</span>
                         <div>
                             <h3 class="font-sans font-bold text-sm sm:text-base text-white" data-i18n-en="3 x 24 Hour Static Soak Test &amp; Written Warranty" data-i18n-id="Uji Rendam 3 x 24 Jam &amp; Serah Terima Tertulis">Uji Rendam 3 x 24 Jam &amp; Serah Terima Tertulis</h3>
                             <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed mt-1" data-i18n-en="After multi-layer waterproofing and tiling, the pool basin undergoes a 72-hour static water level check accompanied by written handover documentation." data-i18n-id="Setelah waterproofing berlapis dan pemasangan mozaik selesai, bak kolam direndam air statis selama 3 x 24 jam disertai berita acara serah terima.">
@@ -686,7 +686,7 @@ require __DIR__ . '/../includes/header.php';
                         </div>
                     </div>
                     <div class="p-5 rounded-xl bg-white/[0.04] border border-white/12 flex items-start gap-4">
-                        <span class="font-serif text-lg font-bold text-gold-400 shrink-0">04</span>
+                        <span class="font-display text-lg font-bold text-gold-400 shrink-0">04</span>
                         <div>
                             <h3 class="font-sans font-bold text-sm sm:text-base text-white" data-i18n-en="Direct After-Sales &amp; Genuine Spare Parts" data-i18n-id="Dukungan Purna Jual &amp; Suku Cadang Resmi">Dukungan Purna Jual &amp; Suku Cadang Resmi</h3>
                             <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed mt-1" data-i18n-id="Ketersediaan mechanical seal, impeller, o-ring, media pasir silika, dan bahan kimia dari 15 merek resmi tetap terjamin setelah kolam beroperasi." data-i18n-en="Genuine mechanical seals, impellers, O-rings, silica filter sand, and water chemicals across 15 official brands remain supported long after handover.">
@@ -721,7 +721,7 @@ require __DIR__ . '/../includes/header.php';
                     KONSULTASI AWAL GRATIS
                 </p>
                 <h2
-                    class="font-serif font-semibold text-2xl sm:text-3xl text-navy-900 leading-tight"
+                    class="font-display font-semibold text-2xl sm:text-3xl text-navy-900 leading-tight"
                     data-i18n-en="Request a Site Survey &amp; Written Pool Budget Estimate"
                     data-i18n-id="Minta Jadwal Survei Lokasi &amp; Estimasi RAB Kolam Renang"
                 >
@@ -868,7 +868,7 @@ require __DIR__ . '/../includes/header.php';
                     PERTANYAAN UMUM
                 </p>
                 <h2
-                    class="font-serif font-semibold text-2xl sm:text-3xl text-navy-900 leading-tight"
+                    class="font-display font-semibold text-2xl sm:text-3xl text-navy-900 leading-tight"
                     data-i18n-en="Questions About Building &amp; Renovating Pools in Bandung &amp; West Java"
                     data-i18n-id="Tanya Jawab Seputar Jasa Kolam Renang di Bandung &amp; Jawa Barat"
                 >

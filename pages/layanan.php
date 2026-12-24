@@ -144,7 +144,7 @@ require __DIR__ . '/../includes/header.php';
                             </span>
                             <span data-i18n-en="Service <?= e($svc['num']) ?> • <?= e($svc['title_en']) ?>" data-i18n-id="Layanan <?= e($svc['num']) ?> • <?= e($svc['title']) ?>">Layanan <?= e($svc['num']) ?> • <?= e($svc['title']) ?></span>
                         </div>
-                        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n-en="<?= e($svc['title_en']) ?>" data-i18n-id="<?= e($svc['title']) ?>"><?= e($svc['title']) ?></h2>
+                        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n-en="<?= e($svc['title_en']) ?>" data-i18n-id="<?= e($svc['title']) ?>"><?= e($svc['title']) ?></h2>
                         <p class="text-sm text-[#4A5668] leading-relaxed" data-i18n-en="<?= e($svc['desc_en'] ?? $svc['desc']) ?>" data-i18n-id="<?= e($svc['desc']) ?>"><?= e($svc['desc']) ?></p>
 
                         <ul class="space-y-1.5 text-xs sm:text-sm text-[#556275]">
@@ -189,7 +189,7 @@ require __DIR__ . '/../includes/header.php';
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-6 space-y-4">
                     <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="CIRCULATION &amp; FILTRATION SPECIALIZATION" data-i18n-id="SPESIALISASI SISTEM SIRKULASI &amp; FILTRASI">SPESIALISASI SISTEM SIRKULASI &amp; FILTRASI</p>
-                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 leading-snug" data-i18n-en="Why Precision Water Circulation is Essential?" data-i18n-id="Mengapa Sistem Sirkulasi yang Tepat Sangat Krusial?">
+                    <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900 leading-snug" data-i18n-en="Why Precision Water Circulation is Essential?" data-i18n-id="Mengapa Sistem Sirkulasi yang Tepat Sangat Krusial?">
                         Mengapa Sistem Sirkulasi yang Tepat Sangat Krusial?
                     </h2>
                     <p class="text-sm text-[#4A5668] leading-relaxed" data-i18n-en="Many swimming pools face chronic cloudiness or excessive chemical costs not due to disinfectant shortages, but rather because of inaccurate circulation flow sizing and excessive pipe friction loss. Undersized piping forces pump motors beyond their peak efficiency point, triggering mechanical cavitation, overheating, and unnecessary electrical consumption." data-i18n-id="Banyak kolam renang mengalami masalah air keruh kronis atau pemborosan bahan kimia bukan karena kekurangan disinfektan, melainkan akibat kesalahan kalkulasi debit sirkulasi (flow rate) dan hambatan gesekan (friction loss) pipa. Pipa yang terlalu kecil memaksa motor pompa bekerja di luar titik efisiensi terbaiknya, memicu kavitasi mekanis, panas berlebih, dan boros listrik.">
@@ -230,7 +230,7 @@ require __DIR__ . '/../includes/header.php';
 
             <!-- 4 Pilar Pekerjaan Hidrolika -->
             <div>
-                <h3 class="font-serif text-2xl font-semibold text-navy-900 mb-6" data-i18n-en="4 Pillars of Circulation &amp; Filtration Engineering" data-i18n-id="4 Pilar Pekerjaan Sistem Sirkulasi &amp; Filtrasi">4 Pilar Pekerjaan Sistem Sirkulasi &amp; Filtrasi</h3>
+                <h3 class="font-display text-2xl font-semibold text-navy-900 mb-6" data-i18n-en="4 Pillars of Circulation &amp; Filtration Engineering" data-i18n-id="4 Pilar Pekerjaan Sistem Sirkulasi &amp; Filtrasi">4 Pilar Pekerjaan Sistem Sirkulasi &amp; Filtrasi</h3>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <?php foreach ($hydraulicPillars as $hp): ?>
                         <article class="p-6 rounded-xl border border-[#EFECE5] bg-cream-50/60 shadow-card-soft flex flex-col justify-between">
@@ -239,7 +239,7 @@ require __DIR__ . '/../includes/header.php';
                                     <span class="w-9 h-9 rounded-full bg-navy-900 text-gold-400 font-bold text-xs flex items-center justify-center"><?= e($hp['num']) ?></span>
                                     <span class="px-2.5 py-1 rounded bg-white border border-[#E6DFD1] text-[11px] font-semibold text-gold-700" data-i18n-en="<?= e($hp['tag_en']) ?>" data-i18n-id="<?= e($hp['tag']) ?>"><?= e($hp['tag']) ?></span>
                                 </div>
-                                <h4 class="font-serif text-lg font-bold text-navy-900 mb-2" data-i18n-en="<?= e($hp['title_en']) ?>" data-i18n-id="<?= e($hp['title']) ?>"><?= e($hp['title']) ?></h4>
+                                <h4 class="font-display text-lg font-bold text-navy-900 mb-2" data-i18n-en="<?= e($hp['title_en']) ?>" data-i18n-id="<?= e($hp['title']) ?>"><?= e($hp['title']) ?></h4>
                                 <p class="text-xs sm:text-sm text-[#556275] leading-relaxed" data-i18n-en="<?= e($hp['desc_en']) ?>" data-i18n-id="<?= e($hp['desc']) ?>"><?= e($hp['desc']) ?></p>
                             </div>
                         </article>
@@ -251,7 +251,7 @@ require __DIR__ . '/../includes/header.php';
             <div>
                 <div class="mb-5">
                     <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="SYSTEM SELECTION GUIDE" data-i18n-id="PANDUAN PEMILIHAN SISTEM">PANDUAN PEMILIHAN SISTEM</p>
-                    <h3 class="font-serif text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="Technical Comparison: Skimmer Box vs Overflow System" data-i18n-id="Komparasi Teknis: Sistem Skimmer Box vs Sistem Overflow">Komparasi Teknis: Sistem Skimmer Box vs Sistem Overflow</h3>
+                    <h3 class="font-display text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="Technical Comparison: Skimmer Box vs Overflow System" data-i18n-id="Komparasi Teknis: Sistem Skimmer Box vs Sistem Overflow">Komparasi Teknis: Sistem Skimmer Box vs Sistem Overflow</h3>
                 </div>
                 <div class="overflow-x-auto border border-[#EAE5DC] rounded-2xl shadow-card-soft">
                     <table class="w-full text-left border-collapse text-xs sm:text-sm">
@@ -297,7 +297,7 @@ require __DIR__ . '/../includes/header.php';
             <div>
                 <div class="mb-5">
                     <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="STANDARD OPERATING PROCEDURE" data-i18n-id="STANDARD OPERATING PROCEDURE">STANDARD OPERATING PROCEDURE</p>
-                    <h3 class="font-serif text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="5-Stage Piping Execution &amp; Pressure Testing Procedures" data-i18n-id="5 Tahapan Prosedur Pengerjaan &amp; Pengujian Pemipaan">5 Tahapan Prosedur Pengerjaan &amp; Pengujian Pemipaan</h3>
+                    <h3 class="font-display text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="5-Stage Piping Execution &amp; Pressure Testing Procedures" data-i18n-id="5 Tahapan Prosedur Pengerjaan &amp; Pengujian Pemipaan">5 Tahapan Prosedur Pengerjaan &amp; Pengujian Pemipaan</h3>
                 </div>
                 <div class="space-y-3.5">
                     <?php foreach ($hydraulicSteps as $hs): ?>

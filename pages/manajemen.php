@@ -42,17 +42,17 @@ require __DIR__ . '/../includes/header.php';
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
                 <div class="p-6 rounded-xl bg-cream-50 border border-[#EFECE5]">
                     <p class="text-xs font-bold uppercase tracking-wider text-gold-600" data-i18n-en="Structured Workflow" data-i18n-id="Tahapan Terstruktur">Tahapan Terstruktur</p>
-                    <p class="font-serif text-3xl font-bold text-navy-900 mt-2" data-i18n-en="7 SOP Stages" data-i18n-id="7 Tahap SOP">7 Tahap SOP</p>
+                    <p class="font-display text-3xl font-bold text-navy-900 mt-2" data-i18n-en="7 SOP Stages" data-i18n-id="7 Tahap SOP">7 Tahap SOP</p>
                     <p class="text-xs text-[#556275] mt-1" data-i18n-en="Site survey, 3D design, construction &amp; quality control" data-i18n-id="Survei, desain 3D, konstruksi &amp; kontrol mutu">Survei, desain 3D, konstruksi &amp; kontrol mutu</p>
                 </div>
                 <div class="p-6 rounded-xl bg-cream-50 border border-[#EFECE5]">
                     <p class="text-xs font-bold uppercase tracking-wider text-gold-600" data-i18n-en="Plumbing Pressure Test" data-i18n-id="Pengujian Jalur Pipa">Pengujian Jalur Pipa</p>
-                    <p class="font-serif text-3xl font-bold text-navy-900 mt-2">2.5 – 3.0 Bar</p>
+                    <p class="font-display text-3xl font-bold text-navy-900 mt-2">2.5 – 3.0 Bar</p>
                     <p class="text-xs text-[#556275] mt-1" data-i18n-en="Hydrostatic pressure testing before concrete pour" data-i18n-id="Hydrostatic pressure test sebelum pengecoran">Hydrostatic pressure test sebelum pengecoran</p>
                 </div>
                 <div class="p-6 rounded-xl bg-cream-50 border border-[#EFECE5]">
                     <p class="text-xs font-bold uppercase tracking-wider text-gold-600" data-i18n-en="Leak Testing &amp; Handover" data-i18n-id="Uji Kebocoran &amp; Serah Terima">Uji Kebocoran &amp; Serah Terima</p>
-                    <p class="font-serif text-3xl font-bold text-navy-900 mt-2" data-i18n-en="3 × 24 Hours" data-i18n-id="3 × 24 Jam">3 × 24 Jam</p>
+                    <p class="font-display text-3xl font-bold text-navy-900 mt-2" data-i18n-en="3 × 24 Hours" data-i18n-id="3 × 24 Jam">3 × 24 Jam</p>
                     <p class="text-xs text-[#556275] mt-1" data-i18n-en="Pool shell immersion test &amp; formal warranty certificate" data-i18n-id="Perendaman bak kolam &amp; sertifikat garansi resmi">Perendaman bak kolam &amp; sertifikat garansi resmi</p>
                 </div>
             </div>
@@ -60,7 +60,7 @@ require __DIR__ . '/../includes/header.php';
             <!-- 7 Tahap SOP Manajemen Proyek -->
             <div>
                 <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="EXECUTION WORKFLOW" data-i18n-id="ALUR PELAKSANAAN">ALUR PELAKSANAAN</p>
-                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5 mb-6" data-i18n-en="Dunia Pool &amp; Pond 7-Stage Project Management SOP" data-i18n-id="7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond">7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond</h2>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5 mb-6" data-i18n-en="Dunia Pool &amp; Pond 7-Stage Project Management SOP" data-i18n-id="7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond">7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond</h2>
                 <div class="divide-y divide-[#EFECE5] border border-[#EFECE5] rounded-2xl overflow-hidden shadow-card-soft">
                     <?php foreach ($timelineSteps as $idx => $step): ?>
                         <div class="p-6 sm:p-7 flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white hover:bg-cream-50/70 transition-colors">
@@ -87,7 +87,7 @@ require __DIR__ . '/../includes/header.php';
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
                     <div class="lg:col-span-4 space-y-4">
                         <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="TECHNICAL FAQ" data-i18n-id="TANYA JAWAB TEKNIS">TANYA JAWAB TEKNIS</p>
-                        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 leading-snug" data-i18n-en="Frequently Asked Questions (FAQ)" data-i18n-id="Pertanyaan yang Sering Diajukan (FAQ)">
+                        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900 leading-snug" data-i18n-en="Frequently Asked Questions (FAQ)" data-i18n-id="Pertanyaan yang Sering Diajukan (FAQ)">
                             Pertanyaan yang Sering Diajukan (FAQ)
                         </h2>
                         <p class="text-xs sm:text-sm text-[#556275] leading-relaxed" data-i18n-en="Information regarding new pool inquiries, leak renovations, pump &amp; filter sizing calculations, and our service coverage areas." data-i18n-id="Informasi seputar konsultasi proyek baru, renovasi kebocoran, perhitungan kapasitas pompa &amp; filter, hingga cakupan wilayah layanan kami.">
@@ -95,7 +95,7 @@ require __DIR__ . '/../includes/header.php';
                         </p>
                         <div class="p-6 rounded-2xl bg-navy-900 text-white space-y-3.5 shadow-lg">
                             <p class="text-[11px] font-bold uppercase tracking-widest text-gold-400" data-i18n-en="Technical Consultation Desk" data-i18n-id="Meja Konsultasi Teknis">Meja Konsultasi Teknis</p>
-                            <h3 class="font-serif text-lg font-semibold" data-i18n-en="Need Volume Calculations &amp; BOQ?" data-i18n-id="Butuh Hitungan Kubikasi &amp; RAB?">Butuh Hitungan Kubikasi &amp; RAB?</h3>
+                            <h3 class="font-display text-lg font-semibold" data-i18n-en="Need Volume Calculations &amp; BOQ?" data-i18n-id="Butuh Hitungan Kubikasi &amp; RAB?">Butuh Hitungan Kubikasi &amp; RAB?</h3>
                             <p class="text-xs text-white/75 leading-relaxed" data-i18n-en="Contact our senior technical team in Padalarang, West Bandung directly to evaluate your land dimensions." data-i18n-id="Hubungi langsung tim teknisi kami di Padalarang, Bandung Barat untuk evaluasi ukuran lahan Anda.">
                                 Hubungi langsung tim teknisi kami di Padalarang, Bandung Barat untuk evaluasi ukuran lahan Anda.
                             </p>

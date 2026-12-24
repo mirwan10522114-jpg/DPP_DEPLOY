@@ -32,7 +32,7 @@ $mapsUrl = 'https://www.google.com/maps/place/Alat+Kolam+Renang+Bandung+Barat/da
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10 py-11 sm:py-12 relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
                 <h2
-                    class="font-serif text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
+                    class="font-display text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
                     data-i18n-en="Optimize Your Property with a Precision-Engineered Pool"
                     data-i18n-id="Wujudkan Kolam Renang Berkualitas &amp; Bebas Bocor Bersama Spesialis"
                 >

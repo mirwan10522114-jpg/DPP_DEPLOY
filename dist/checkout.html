@@ -33,10 +33,10 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Ringkasan Konsultasi & Penawaran Harga WhatsApp","description":"Ringkasan item pilihan dari Katalog Dunia Pool & Pond untuk konsultasi dan permintaan penawaran harga resmi langsung via WhatsApp tanpa pembayaran otomatis di website.","url":"https://www.duniapoolandpond.my.id/checkout","isPartOf":{"@type":"WebSite","name":"Dunia Pool & Pond","url":"https://www.duniapoolandpond.my.id/"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://www.duniapoolandpond.my.id/"},{"@type":"ListItem","position":2,"name":"Katalog Produk","item":"https://www.duniapoolandpond.my.id/produk"},{"@type":"ListItem","position":3,"name":"Ringkasan Konsultasi","item":"https://www.duniapoolandpond.my.id/checkout"}]}</script>
 
-    <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Corporate UI Sans) -->
+    <!-- Google Fonts: Archivo (satu keluarga; judul memakai lebar 110%) -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..112,400..700;1,100..112,400..700&amp;display=swap" rel="stylesheet" />
 
     <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
     <script>
@@ -65,8 +65,8 @@
                         }
                     },
                     fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'Cambria', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+                        display: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
+                        sans: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
                     },
                     boxShadow: {
                         'card-soft': '0 4px 24px rgba(9, 24, 43, 0.045)',
@@ -79,6 +79,9 @@
     <style>
         a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
             cursor: pointer;
+        }
+        .font-display {
+            font-stretch: 110%;
         }
         button:disabled, input:disabled, select:disabled, textarea:disabled {
             cursor: not-allowed;
@@ -127,8 +130,8 @@
         <!-- Brand Logo -->
         <a aria-label="Dunia Pool &amp; Pond — Beranda" class="shrink-0 rounded-md focus:outline-none focus:ring-2 focus:ring-gold-400 focus:ring-offset-2 focus:ring-offset-navy-900" href="/">
                 <span class="inline-flex flex-col text-left select-none">
-        <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+        <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
     </span>        </a>
 
         <!-- Desktop Navigation -->
@@ -201,7 +204,7 @@
                     </nav>
 
         <!-- Right CTA & Language Selector -->
-        <div class="flex items-center gap-2.5 shrink-0">
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
             <a
                 class="hidden sm:inline-flex items-center justify-center gap-2 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs px-4 h-10 rounded-md shadow-sm transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-300 focus:ring-offset-2 focus:ring-offset-navy-900"
                 href="https://wa.me/6282118075560?text=Halo%20Dunia%20Pool%20%26%20Pond%2C%20saya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20proyek%20kolam%20renang."
@@ -217,7 +220,7 @@
                     aria-expanded="false"
                     aria-haspopup="true"
                     aria-label="Pilih bahasa"
-                    class="inline-flex items-center justify-center gap-2 h-10 px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                    class="inline-flex items-center justify-center gap-1.5 sm:gap-2 h-10 px-2.5 sm:px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
                     id="langDropdownBtn"
                     type="button"
                 >
@@ -379,7 +382,7 @@
                     KONSULTASI &amp; PENAWARAN HARGA RESMI WHATSAPP
                 </p>
                 <h1
-                    class="font-serif font-semibold text-2xl sm:text-4xl text-white leading-tight"
+                    class="font-display font-semibold text-2xl sm:text-4xl text-white leading-tight"
                     data-i18n-en="Selected Items &amp; Direct WhatsApp Quote Summary"
                     data-i18n-id="Ringkasan Item Pilihan &amp; Konsultasi Harga via WhatsApp"
                 >
@@ -406,7 +409,7 @@
                     <div class="hidden bg-white border border-[#E5DFD3] rounded-2xl shadow-card-soft overflow-hidden" id="checkoutItemsPanel">
                         <div class="px-5 sm:px-6 py-4 border-b border-[#EFECE5] flex flex-wrap items-center justify-between gap-3">
                             <div>
-                                <h2 class="font-serif text-xl font-semibold text-navy-900" data-i18n-en="Selected Catalog Items" data-i18n-id="Daftar Item Pilihan Anda">Daftar Item Pilihan Anda</h2>
+                                <h2 class="font-display text-xl font-semibold text-navy-900" data-i18n-en="Selected Catalog Items" data-i18n-id="Daftar Item Pilihan Anda">Daftar Item Pilihan Anda</h2>
                                 <p class="text-xs text-[#4A5668] mt-0.5" id="checkoutItemsMeta">0 item dipilih</p>
                             </div>
                             <button
@@ -443,7 +446,7 @@
                     <div class="bg-white border border-[#E5DFD3] rounded-2xl p-6 sm:p-8 shadow-card-soft space-y-5" id="checkoutEmptyPanel">
                         <div class="space-y-2">
                             <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#8A621F]" data-i18n-en="CONSULTATION READY" data-i18n-id="SIAP KONSULTASI">SIAP KONSULTASI</p>
-                            <h2 class="font-serif text-2xl font-semibold text-navy-900" data-i18n-en="No Catalog Items Selected Yet" data-i18n-id="Belum Ada Item Katalog yang Dipilih">Belum Ada Item Katalog yang Dipilih</h2>
+                            <h2 class="font-display text-2xl font-semibold text-navy-900" data-i18n-en="No Catalog Items Selected Yet" data-i18n-id="Belum Ada Item Katalog yang Dipilih">Belum Ada Item Katalog yang Dipilih</h2>
                             <p class="text-sm text-[#4A5668] leading-relaxed" data-i18n-en="Browse our 11 equipment categories or pick items from the quick catalog selector below to build a WhatsApp consultation summary, or chat directly with our team." data-i18n-id="Anda dapat memilih peralatan pada halaman Katalog Produk, menambahkan item lewat daftar cepat di bawah, atau langsung menghubungi tim kami melalui WhatsApp untuk konsultasi dan penawaran harga resmi.">
                                 Anda dapat memilih peralatan pada halaman Katalog Produk, menambahkan item lewat daftar cepat di bawah, atau langsung menghubungi tim kami melalui WhatsApp untuk konsultasi dan penawaran harga resmi.
                             </p>
@@ -481,7 +484,7 @@
                     <div class="bg-white border border-[#E5DFD3] rounded-2xl p-5 sm:p-6 shadow-card-soft space-y-4">
                         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
                             <div>
-                                <h2 class="font-serif text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Add Another Product or Service" data-i18n-id="Tambah Item Produk atau Layanan Lain">Tambah Item Produk atau Layanan Lain</h2>
+                                <h2 class="font-display text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Add Another Product or Service" data-i18n-id="Tambah Item Produk atau Layanan Lain">Tambah Item Produk atau Layanan Lain</h2>
                                 <p class="text-xs text-[#4A5668] mt-0.5" data-i18n-en="Pick any item from our 21 official Meta catalog entries to include in your WhatsApp inquiry." data-i18n-id="Pilih item dari 21 kode katalog resmi untuk ditambahkan ke ringkasan konsultasi WhatsApp Anda.">
                                     Pilih item dari 21 kode katalog resmi untuk ditambahkan ke ringkasan konsultasi WhatsApp Anda.
                                 </p>
@@ -544,7 +547,7 @@
                     <!-- Optional Customer Context Fields (Improves Quote Accuracy, Never Blocks WhatsApp Click) -->
                     <div class="bg-white border border-[#E5DFD3] rounded-2xl p-5 sm:p-6 shadow-card-soft space-y-4">
                         <div>
-                            <h2 class="font-serif text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Additional Details (Optional)" data-i18n-id="Detail Tambahan untuk Penawaran (Opsional)">Detail Tambahan untuk Penawaran (Opsional)</h2>
+                            <h2 class="font-display text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Additional Details (Optional)" data-i18n-id="Detail Tambahan untuk Penawaran (Opsional)">Detail Tambahan untuk Penawaran (Opsional)</h2>
                             <p class="text-xs text-[#4A5668] mt-0.5" data-i18n-en="Fill in your name, city, or pool specifications if you want them automatically included in the WhatsApp message." data-i18n-id="Boleh dikosongkan. Jika diisi, data ini otomatis masuk ke pesan WhatsApp agar tim lebih cepat menyiapkan penawaran harga resmi.">
                                 Boleh dikosongkan. Jika diisi, data ini otomatis masuk ke pesan WhatsApp agar tim lebih cepat menyiapkan penawaran harga resmi.
                             </p>
@@ -589,7 +592,7 @@
                     <div class="bg-navy-900 text-white rounded-2xl border border-gold-400/35 p-6 sm:p-7 shadow-card-hover space-y-5">
                         <div class="space-y-1.5 pb-4 border-b border-white/15">
                             <p class="text-gold-400 text-[11px] font-bold uppercase tracking-[0.14em]">TANPA PAYMENT GATEWAY</p>
-                            <h2 class="font-serif text-2xl font-semibold text-white">Ringkasan Konsultasi</h2>
+                            <h2 class="font-display text-2xl font-semibold text-white">Ringkasan Konsultasi</h2>
                         </div>
 
                         <!-- Mandatory Clear Business Notice -->
@@ -692,8 +695,8 @@
             <img alt="" aria-hidden="true" class="h-full w-auto object-contain" src="/images/brand/logo-dpp.png?v=1163858c" />
         </span>
         <span class="flex flex-col text-left">
-            <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+            <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
         </span>
     </span>                </a>
                 <p
@@ -1221,7 +1224,7 @@
                                         '<span class="px-2 py-0.5 rounded border text-[11px] font-mono font-bold ' + badgeColor + '">' + safeHtml(item.id) + '</span>' +
                                         '<span class="text-[11px] font-semibold text-[#8A621F]">' + safeHtml(item.type) + '</span>' +
                                     '</div>' +
-                                    '<h3 class="font-serif font-semibold text-base sm:text-[17px] text-navy-900 leading-snug">' + safeHtml(item.name) + '</h3>' +
+                                    '<h3 class="font-display font-semibold text-base sm:text-[17px] text-navy-900 leading-snug">' + safeHtml(item.name) + '</h3>' +
                                     '<div class="flex flex-wrap items-center gap-3 text-xs text-[#4A5668]">' +
                                         '<span>Harga: <strong class="text-navy-900">Tanya via WhatsApp</strong></span>' +
                                         (item.known ? '<a class="inline-flex items-center min-h-[44px] -my-2 text-navy-900 hover:text-[#8A621F] underline underline-offset-4 font-medium" href="' + safeHtml(item.href) + '">Lihat detail</a>' : '') +

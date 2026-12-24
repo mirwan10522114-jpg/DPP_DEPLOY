@@ -33,10 +33,10 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Katalog 11 Kategori Peralatan & Material Kolam Renang","description":"Katalog 11 kategori peralatan dan material kolam renang resmi: pompa sirkulasi, sand filter, bahan kimia air, fitting plumbing, lampu LED, pemanas, hingga suku cadang 15 merek ternama.","url":"https://www.duniapoolandpond.my.id/produk","isPartOf":{"@type":"WebSite","name":"Dunia Pool & Pond","url":"https://www.duniapoolandpond.my.id/"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://www.duniapoolandpond.my.id/"},{"@type":"ListItem","position":2,"name":"Katalog Produk","item":"https://www.duniapoolandpond.my.id/produk"}]}</script>
 
-    <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Corporate UI Sans) -->
+    <!-- Google Fonts: Archivo (satu keluarga; judul memakai lebar 110%) -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..112,400..700;1,100..112,400..700&amp;display=swap" rel="stylesheet" />
 
     <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
     <script>
@@ -65,8 +65,8 @@
                         }
                     },
                     fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'Cambria', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+                        display: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
+                        sans: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
                     },
                     boxShadow: {
                         'card-soft': '0 4px 24px rgba(9, 24, 43, 0.045)',
@@ -79,6 +79,9 @@
     <style>
         a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
             cursor: pointer;
+        }
+        .font-display {
+            font-stretch: 110%;
         }
         button:disabled, input:disabled, select:disabled, textarea:disabled {
             cursor: not-allowed;
@@ -127,8 +130,8 @@
         <!-- Brand Logo -->
         <a aria-label="Dunia Pool &amp; Pond — Beranda" class="shrink-0 rounded-md focus:outline-none focus:ring-2 focus:ring-gold-400 focus:ring-offset-2 focus:ring-offset-navy-900" href="/">
                 <span class="inline-flex flex-col text-left select-none">
-        <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+        <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
     </span>        </a>
 
         <!-- Desktop Navigation -->
@@ -201,7 +204,7 @@
                     </nav>
 
         <!-- Right CTA & Language Selector -->
-        <div class="flex items-center gap-2.5 shrink-0">
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
             <a
                 class="hidden sm:inline-flex items-center justify-center gap-2 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs px-4 h-10 rounded-md shadow-sm transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-300 focus:ring-offset-2 focus:ring-offset-navy-900"
                 href="https://wa.me/6282118075560?text=Halo%20Dunia%20Pool%20%26%20Pond%2C%20saya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20proyek%20kolam%20renang."
@@ -217,7 +220,7 @@
                     aria-expanded="false"
                     aria-haspopup="true"
                     aria-label="Pilih bahasa"
-                    class="inline-flex items-center justify-center gap-2 h-10 px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                    class="inline-flex items-center justify-center gap-1.5 sm:gap-2 h-10 px-2.5 sm:px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
                     id="langDropdownBtn"
                     type="button"
                 >
@@ -400,7 +403,7 @@
                 <span aria-hidden="true" class="w-6 h-[2px] rounded-full bg-gold-400"></span>
                 <p class="text-gold-400 text-xs font-bold uppercase tracking-[0.18em]" data-i18n-en="OFFICIAL PRODUCT CATALOG" data-i18n-id="KATALOG PENGADAAN RESMI">KATALOG PENGADAAN RESMI</p>
             </div>
-            <h1 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="11 Categories of Swimming Pool Equipment, Chemicals &amp; Materials" data-i18n-id="Katalog Peralatan, Bahan Kimia &amp; Material Kolam Renang">
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="11 Categories of Swimming Pool Equipment, Chemicals &amp; Materials" data-i18n-id="Katalog Peralatan, Bahan Kimia &amp; Material Kolam Renang">
                 Katalog Peralatan, Bahan Kimia &amp; Material Kolam Renang
             </h1>
             <p class="text-white/80 text-sm sm:text-base leading-relaxed mt-4 max-w-2xl" data-i18n-en="Complete 11-category procurement structure from circulation pumps, sand filters, cleaning tools, pool chemicals, plumbing fittings, IP68 LED lights, water treatment, accessories, heating &amp; automation, mosaic finishing, to genuine spare parts." data-i18n-id="Struktur 11 kategori pengadaan lengkap mulai dari pompa sirkulasi, sand filter, peralatan pembersih, kimia air, fitting plumbing, lampu LED IP68, pengolahan air, aksesori, pemanas &amp; otomasi, finishing mozaik, hingga suku cadang resmi.">
@@ -458,7 +461,7 @@
                         <span class="px-2 py-0.5 rounded bg-gold-400/15 border border-gold-400/45 font-mono font-bold text-gold-300" id="meta-item-code"></span>
                         <span class="text-white/75">Item Katalog Meta</span>
                     </div>
-                    <h2 class="font-serif text-lg sm:text-xl font-semibold text-white" id="meta-item-name"></h2>
+                    <h2 class="font-display text-lg sm:text-xl font-semibold text-white" id="meta-item-name"></h2>
                     <p class="text-xs text-white/80">Harga resmi menyesuaikan merek dan spesifikasi kolam. Silakan lanjut ke ringkasan konsultasi atau chat WhatsApp langsung.</p>
                 </div>
                 <div class="flex flex-wrap items-center gap-2.5 shrink-0">
@@ -596,7 +599,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Swimming Pool Pump" data-i18n-id="Pompa Kolam Renang">
                                         Swimming Pool Pump                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Circulation, Variable Speed &amp; Pool Booster Pumps" data-i18n-id="Pompa Sirkulasi, Variable Speed &amp; Booster Kolam">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Circulation, Variable Speed &amp; Pool Booster Pumps" data-i18n-id="Pompa Sirkulasi, Variable Speed &amp; Booster Kolam">
                                         Pompa Sirkulasi, Variable Speed &amp; Booster Kolam                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Pompa Sirkulasi, Variable Speed &amp; Booster Kolam" data-i18n-id="Circulation, Variable Speed &amp; Pool Booster Pumps">Circulation, Variable Speed &amp; Pool Booster Pumps</p>
                                 </div>
@@ -699,7 +702,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Swimming Pool Filter" data-i18n-id="Filter Kolam Renang">
                                         Swimming Pool Filter                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Fiberglass Sand Filter, Cartridge Filter &amp; Silica/Glass Media" data-i18n-id="Tabung Sand Filter, Cartridge, Multiport Valve &amp; Media">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Fiberglass Sand Filter, Cartridge Filter &amp; Silica/Glass Media" data-i18n-id="Tabung Sand Filter, Cartridge, Multiport Valve &amp; Media">
                                         Tabung Sand Filter, Cartridge, Multiport Valve &amp; Media                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Tabung Sand Filter, Cartridge, Multiport Valve &amp; Media" data-i18n-id="Fiberglass Sand Filter, Cartridge Filter &amp; Silica/Glass Media">Fiberglass Sand Filter, Cartridge Filter &amp; Silica/Glass Media</p>
                                 </div>
@@ -804,7 +807,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Cleaning Equipment" data-i18n-id="Peralatan Pembersih">
                                         Pool Cleaning Equipment                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Manual Cleaning Sets &amp; Robotic Pool Cleaners" data-i18n-id="Set Pembersih Manual &amp; Robotic Pool Cleaner">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Manual Cleaning Sets &amp; Robotic Pool Cleaners" data-i18n-id="Set Pembersih Manual &amp; Robotic Pool Cleaner">
                                         Set Pembersih Manual &amp; Robotic Pool Cleaner                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Set Pembersih Manual &amp; Robotic Pool Cleaner" data-i18n-id="Manual Cleaning Sets &amp; Robotic Pool Cleaners">Manual Cleaning Sets &amp; Robotic Pool Cleaners</p>
                                 </div>
@@ -912,7 +915,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Chemical" data-i18n-id="Bahan Kimia Kolam">
                                         Pool Chemical                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Pool Chemicals: Chlorine, Sanitizers, pH Balancers &amp; Clarifiers" data-i18n-id="Bahan Kimia Kolam: Chlorine, Kaporit, pH &amp; Penjernih Air">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Pool Chemicals: Chlorine, Sanitizers, pH Balancers &amp; Clarifiers" data-i18n-id="Bahan Kimia Kolam: Chlorine, Kaporit, pH &amp; Penjernih Air">
                                         Bahan Kimia Kolam: Chlorine, Kaporit, pH &amp; Penjernih Air                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Bahan Kimia Kolam: Chlorine, Kaporit, pH &amp; Penjernih Air" data-i18n-id="Pool Chemicals: Chlorine, Sanitizers, pH Balancers &amp; Clarifiers">Pool Chemicals: Chlorine, Sanitizers, pH Balancers &amp; Clarifiers</p>
                                 </div>
@@ -1022,7 +1025,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Fittings &amp; Plumbing" data-i18n-id="Fitting &amp; Plumbing">
                                         Pool Fittings &amp; Plumbing                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Skimmer Boxes, Return Inlets, Main Drains &amp; Plumbing Valves" data-i18n-id="Skimmer Box, Return Inlet, Main Drain &amp; Plumbing Valve">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Skimmer Boxes, Return Inlets, Main Drains &amp; Plumbing Valves" data-i18n-id="Skimmer Box, Return Inlet, Main Drain &amp; Plumbing Valve">
                                         Skimmer Box, Return Inlet, Main Drain &amp; Plumbing Valve                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Skimmer Box, Return Inlet, Main Drain &amp; Plumbing Valve" data-i18n-id="Skimmer Boxes, Return Inlets, Main Drains &amp; Plumbing Valves">Skimmer Boxes, Return Inlets, Main Drains &amp; Plumbing Valves</p>
                                 </div>
@@ -1131,7 +1134,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Lighting" data-i18n-id="Lampu Kolam Renang">
                                         Pool Lighting                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Underwater LED Lights, RGB Systems &amp; 12V Transformers" data-i18n-id="Lampu Underwater LED, Lampu RGB &amp; Trafo 12V">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Underwater LED Lights, RGB Systems &amp; 12V Transformers" data-i18n-id="Lampu Underwater LED, Lampu RGB &amp; Trafo 12V">
                                         Lampu Underwater LED, Lampu RGB &amp; Trafo 12V                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Lampu Underwater LED, Lampu RGB &amp; Trafo 12V" data-i18n-id="Underwater LED Lights, RGB Systems &amp; 12V Transformers">Underwater LED Lights, RGB Systems &amp; 12V Transformers</p>
                                 </div>
@@ -1236,7 +1239,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Water Treatment" data-i18n-id="Pengolahan Air Kolam">
                                         Pool Water Treatment                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Salt Chlorinators, Dosing Pumps, UV Sterilizers &amp; Ozone Systems" data-i18n-id="Salt Chlorinator, Dosing Pump, UV Sterilizer &amp; Ozone">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Salt Chlorinators, Dosing Pumps, UV Sterilizers &amp; Ozone Systems" data-i18n-id="Salt Chlorinator, Dosing Pump, UV Sterilizer &amp; Ozone">
                                         Salt Chlorinator, Dosing Pump, UV Sterilizer &amp; Ozone                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Salt Chlorinator, Dosing Pump, UV Sterilizer &amp; Ozone" data-i18n-id="Salt Chlorinators, Dosing Pumps, UV Sterilizers &amp; Ozone Systems">Salt Chlorinators, Dosing Pumps, UV Sterilizers &amp; Ozone Systems</p>
                                 </div>
@@ -1341,7 +1344,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Accessories" data-i18n-id="Aksesori Kolam">
                                         Pool Accessories                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Stainless Ladders, Handrails, Overflow Gratings &amp; Showers" data-i18n-id="Tangga Stainless, Handrail, Overflow Grating &amp; Shower">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Stainless Ladders, Handrails, Overflow Gratings &amp; Showers" data-i18n-id="Tangga Stainless, Handrail, Overflow Grating &amp; Shower">
                                         Tangga Stainless, Handrail, Overflow Grating &amp; Shower                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Tangga Stainless, Handrail, Overflow Grating &amp; Shower" data-i18n-id="Stainless Ladders, Handrails, Overflow Gratings &amp; Showers">Stainless Ladders, Handrails, Overflow Gratings &amp; Showers</p>
                                 </div>
@@ -1445,7 +1448,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Heating &amp; Automation" data-i18n-id="Pemanas &amp; Otomasi Kolam">
                                         Pool Heating &amp; Automation                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Pool Inverter Heat Pumps, Timers &amp; Automation Controllers" data-i18n-id="Heat Pump Pemanas Kolam, Timer &amp; Automation Controller">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Pool Inverter Heat Pumps, Timers &amp; Automation Controllers" data-i18n-id="Heat Pump Pemanas Kolam, Timer &amp; Automation Controller">
                                         Heat Pump Pemanas Kolam, Timer &amp; Automation Controller                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Heat Pump Pemanas Kolam, Timer &amp; Automation Controller" data-i18n-id="Pool Inverter Heat Pumps, Timers &amp; Automation Controllers">Pool Inverter Heat Pumps, Timers &amp; Automation Controllers</p>
                                 </div>
@@ -1550,7 +1553,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Finishing &amp; Waterproofing" data-i18n-id="Finishing &amp; Waterproofing">
                                         Pool Finishing &amp; Waterproofing                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Porcelain Mosaic, Pool Tiles, Waterproofing &amp; Tile Adhesive" data-i18n-id="Mosaic Tile, Keramik Kolam, Waterproofing &amp; Tile Adhesive">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Porcelain Mosaic, Pool Tiles, Waterproofing &amp; Tile Adhesive" data-i18n-id="Mosaic Tile, Keramik Kolam, Waterproofing &amp; Tile Adhesive">
                                         Mosaic Tile, Keramik Kolam, Waterproofing &amp; Tile Adhesive                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Mosaic Tile, Keramik Kolam, Waterproofing &amp; Tile Adhesive" data-i18n-id="Porcelain Mosaic, Pool Tiles, Waterproofing &amp; Tile Adhesive">Porcelain Mosaic, Pool Tiles, Waterproofing &amp; Tile Adhesive</p>
                                 </div>
@@ -1656,7 +1659,7 @@
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="Pool Spare Parts" data-i18n-id="Suku Cadang Kolam">
                                         Pool Spare Parts                                    </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Pump Impellers, Mechanical Seals, O-Rings &amp; Multiport Spares" data-i18n-id="Impeller, Mechanical Seal, O-Ring, Gasket &amp; Valve Parts">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="Pump Impellers, Mechanical Seals, O-Rings &amp; Multiport Spares" data-i18n-id="Impeller, Mechanical Seal, O-Ring, Gasket &amp; Valve Parts">
                                         Impeller, Mechanical Seal, O-Ring, Gasket &amp; Valve Parts                                    </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="Impeller, Mechanical Seal, O-Ring, Gasket &amp; Valve Parts" data-i18n-id="Pump Impellers, Mechanical Seals, O-Rings &amp; Multiport Spares">Pump Impellers, Mechanical Seals, O-Rings &amp; Multiport Spares</p>
                                 </div>
@@ -1741,7 +1744,7 @@
             <!-- Empty State -->
             <div class="hidden py-14 px-6 text-center bg-white border border-[#EAE5DC] rounded-2xl shadow-card-soft" id="empty-state">
                 <p class="text-xs font-bold uppercase tracking-widest text-gold-600 mb-1" data-i18n-en="CATALOG SEARCH" data-i18n-id="PENCARIAN KATALOG">PENCARIAN KATALOG</p>
-                <h3 class="font-serif text-2xl font-semibold text-navy-900" data-i18n-en="Product Not Found" data-i18n-id="Produk Tidak Ditemukan">Produk Tidak Ditemukan</h3>
+                <h3 class="font-display text-2xl font-semibold text-navy-900" data-i18n-en="Product Not Found" data-i18n-id="Produk Tidak Ditemukan">Produk Tidak Ditemukan</h3>
                 <p class="text-xs sm:text-sm text-[#556275] max-w-md mx-auto mt-2 mb-5" data-i18n-en="No categories or brands match your search keywords. Please reset filters or contact our technical team for specific equipment inquiries." data-i18n-id="Tidak ada kategori atau merek yang sesuai kata kunci Anda. Silakan reset filter atau tanyakan tipe unit spesifik langsung kepada tim teknis kami.">
                     Tidak ada kategori atau merek yang sesuai kata kunci Anda. Silakan reset filter atau tanyakan tipe unit spesifik langsung kepada tim teknis kami.
                 </p>
@@ -1754,7 +1757,7 @@
             <div class="bg-white border border-[#EAE5DC] rounded-2xl p-6 sm:p-8 shadow-card-soft">
                 <div class="mb-6">
                     <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="OFFICIAL PROCUREMENT PARTNERS" data-i18n-id="MITRA PENGADAAN RESMI">MITRA PENGADAAN RESMI</p>
-                    <h2 class="font-serif text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="15 Authorized Equipment &amp; Material Brands" data-i18n-id="Daftar 15 Merek Peralatan &amp; Material Pengadaan">
+                    <h2 class="font-display text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="15 Authorized Equipment &amp; Material Brands" data-i18n-id="Daftar 15 Merek Peralatan &amp; Material Pengadaan">
                         Daftar 15 Merek Peralatan &amp; Material Pengadaan
                     </h2>
                     <p class="text-xs sm:text-sm text-[#556275] mt-1" data-i18n-en="Dunia Pool &amp; Pond partners directly with official distributor networks to guarantee genuine pumps, filters, chemicals, mosaics, and certified spare parts." data-i18n-id="Dunia Pool &amp; Pond bermitra dengan jaringan distribusi resmi untuk memastikan keaslian unit pompa, filter, kimia, mozaik, dan suku cadang.">
@@ -1794,7 +1797,7 @@
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10 py-11 sm:py-12 relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
                 <h2
-                    class="font-serif text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
+                    class="font-display text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
                     data-i18n-en="Optimize Your Property with a Precision-Engineered Pool"
                     data-i18n-id="Wujudkan Kolam Renang Berkualitas &amp; Bebas Bocor Bersama Spesialis"
                 >
@@ -1839,8 +1842,8 @@
             <img alt="" aria-hidden="true" class="h-full w-auto object-contain" src="/images/brand/logo-dpp.png?v=1163858c" />
         </span>
         <span class="flex flex-col text-left">
-            <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+            <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
         </span>
     </span>                </a>
                 <p

@@ -33,10 +33,10 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"Tentang Kami Dunia Pool & Pond","description":"Profil Dunia Pool & Pond, spesialis konstruksi, hidrolika, dan pengadaan peralatan kolam renang berdiri sejak 10 Agustus 1997 di Padalarang, Kabupaten Bandung Barat.","url":"https://www.duniapoolandpond.my.id/tentang-kami"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://www.duniapoolandpond.my.id/"},{"@type":"ListItem","position":2,"name":"Tentang Kami","item":"https://www.duniapoolandpond.my.id/tentang-kami"}]}</script>
 
-    <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Corporate UI Sans) -->
+    <!-- Google Fonts: Archivo (satu keluarga; judul memakai lebar 110%) -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..112,400..700;1,100..112,400..700&amp;display=swap" rel="stylesheet" />
 
     <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
     <script>
@@ -65,8 +65,8 @@
                         }
                     },
                     fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'Cambria', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+                        display: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
+                        sans: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
                     },
                     boxShadow: {
                         'card-soft': '0 4px 24px rgba(9, 24, 43, 0.045)',
@@ -79,6 +79,9 @@
     <style>
         a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
             cursor: pointer;
+        }
+        .font-display {
+            font-stretch: 110%;
         }
         button:disabled, input:disabled, select:disabled, textarea:disabled {
             cursor: not-allowed;
@@ -127,8 +130,8 @@
         <!-- Brand Logo -->
         <a aria-label="Dunia Pool &amp; Pond — Beranda" class="shrink-0 rounded-md focus:outline-none focus:ring-2 focus:ring-gold-400 focus:ring-offset-2 focus:ring-offset-navy-900" href="/">
                 <span class="inline-flex flex-col text-left select-none">
-        <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+        <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
     </span>        </a>
 
         <!-- Desktop Navigation -->
@@ -201,7 +204,7 @@
                     </nav>
 
         <!-- Right CTA & Language Selector -->
-        <div class="flex items-center gap-2.5 shrink-0">
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
             <a
                 class="hidden sm:inline-flex items-center justify-center gap-2 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs px-4 h-10 rounded-md shadow-sm transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-300 focus:ring-offset-2 focus:ring-offset-navy-900"
                 href="https://wa.me/6282118075560?text=Halo%20Dunia%20Pool%20%26%20Pond%2C%20saya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20proyek%20kolam%20renang."
@@ -217,7 +220,7 @@
                     aria-expanded="false"
                     aria-haspopup="true"
                     aria-label="Pilih bahasa"
-                    class="inline-flex items-center justify-center gap-2 h-10 px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                    class="inline-flex items-center justify-center gap-1.5 sm:gap-2 h-10 px-2.5 sm:px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
                     id="langDropdownBtn"
                     type="button"
                 >
@@ -400,7 +403,7 @@
                 <span aria-hidden="true" class="w-6 h-[2px] rounded-full bg-gold-400"></span>
                 <p class="text-gold-400 text-xs font-bold uppercase tracking-[0.18em]" data-i18n-en="ABOUT US" data-i18n-id="TENTANG KAMI">TENTANG KAMI</p>
             </div>
-            <h1 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="Over Two Decades of Precision Swimming Pool Engineering" data-i18n-id="Spesialis Konstruksi &amp; Sistem Sirkulasi Kolam Renang Sejak 1997">
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="Over Two Decades of Precision Swimming Pool Engineering" data-i18n-id="Spesialis Konstruksi &amp; Sistem Sirkulasi Kolam Renang Sejak 1997">
                 Spesialis Konstruksi &amp; Sistem Sirkulasi Kolam Renang Sejak 1997
             </h1>
             <p class="text-white/80 text-sm sm:text-base leading-relaxed mt-4 max-w-2xl" data-i18n-en="Headquartered in Padalarang, West Bandung Regency, West Java — prioritizing watertight structural precision, calibrated water circulation, and certified original equipment." data-i18n-id="Berbasis di Padalarang, Kabupaten Bandung Barat, Jawa Barat — mengutamakan ketelitian konstruksi kedap air, perhitungan debit sirkulasi terukur, dan peralatan orisinil bergaransi.">
@@ -412,7 +415,7 @@
     <section class="py-16 sm:py-20 bg-white">
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div class="lg:col-span-7 space-y-5 text-sm sm:text-[15px] text-[#4A5668] leading-relaxed">
-                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n-en="Dunia Pool &amp; Pond Overview" data-i18n-id="Sekilas Dunia Pool &amp; Pond">Sekilas Dunia Pool &amp; Pond</h2>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n-en="Dunia Pool &amp; Pond Overview" data-i18n-id="Sekilas Dunia Pool &amp; Pond">Sekilas Dunia Pool &amp; Pond</h2>
                 <p data-i18n-en="Dunia Pool &amp; Pond was officially established on August 10, 1997 in Padalarang, West Bandung Regency, West Java. Starting as a dedicated local pool builder, we have continuously expanded to handle architectural &amp; circulation planning, reinforced concrete swimming pool and koi pond construction, pump room engineering, equipment procurement, routine maintenance, and after-sales service." data-i18n-id="Dunia Pool &amp; Pond berdiri resmi pada 10 Agustus 1997 di Padalarang, Kabupaten Bandung Barat, Jawa Barat. Berawal sebagai kontraktor kolam lokal, kami terus berkembang menangani perencanaan arsitektural &amp; sirkulasi, konstruksi sipil kolam renang dan kolam ikan hias, instalasi ruang mesin, pengadaan peralatan resmi, perawatan berkala, hingga dukungan purna jual.">
                     <strong class="text-navy-900">Dunia Pool &amp; Pond</strong> berdiri resmi pada <strong class="text-navy-900">10 Agustus 1997</strong> di Padalarang, Kabupaten Bandung Barat, Jawa Barat. Berawal sebagai kontraktor kolam lokal, kami terus berkembang menangani perencanaan arsitektural &amp; sirkulasi, konstruksi sipil kolam renang dan kolam ikan hias, instalasi ruang mesin, pengadaan peralatan resmi, perawatan berkala, hingga dukungan purna jual.
                 </p>
@@ -462,7 +465,7 @@
                 <div class="bg-navy-900 text-white rounded-2xl p-7 sm:p-8 space-y-6 shadow-xl">
                     <div>
                         <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-400" data-i18n-en="Corporate Vision" data-i18n-id="Visi Perusahaan">Visi Perusahaan</span>
-                        <p class="font-serif text-lg font-medium text-white mt-2 leading-relaxed" data-i18n-en="To be Indonesia's most trusted pool and koi pond specialist partner, delivering zero-leak construction, energy-efficient circulation systems, and enduring after-sales technical support." data-i18n-id="Menjadi mitra spesialis kolam renang dan kolam hias terpercaya di Indonesia yang menghadirkan konstruksi bebas bocor, sirkulasi efisien, dan layanan purna jual berkesinambungan.">
+                        <p class="font-display text-lg font-medium text-white mt-2 leading-relaxed" data-i18n-en="To be Indonesia's most trusted pool and koi pond specialist partner, delivering zero-leak construction, energy-efficient circulation systems, and enduring after-sales technical support." data-i18n-id="Menjadi mitra spesialis kolam renang dan kolam hias terpercaya di Indonesia yang menghadirkan konstruksi bebas bocor, sirkulasi efisien, dan layanan purna jual berkesinambungan.">
                             Menjadi mitra spesialis kolam renang dan kolam hias terpercaya di Indonesia yang menghadirkan konstruksi bebas bocor, sirkulasi efisien, dan layanan purna jual berkesinambungan.
                         </p>
                     </div>
@@ -493,7 +496,7 @@
                         </div>
                         <div class="sm:col-span-7 p-5 sm:p-6 flex flex-col justify-center space-y-2">
                             <p class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-gold-600">THE POOL SPECIALIST</p>
-                            <h3 class="font-serif font-semibold text-lg text-navy-900 leading-snug" data-i18n-en="Direct Field Practitioner Guidance" data-i18n-id="Pendampingan Langsung Praktisi Lapangan">Pendampingan Langsung Praktisi Lapangan</h3>
+                            <h3 class="font-display font-semibold text-lg text-navy-900 leading-snug" data-i18n-en="Direct Field Practitioner Guidance" data-i18n-id="Pendampingan Langsung Praktisi Lapangan">Pendampingan Langsung Praktisi Lapangan</h3>
                             <p class="text-xs text-[#556275] leading-relaxed" data-i18n-en="Handled directly by our experienced technical team in Padalarang, West Bandung without third-party middlemen." data-i18n-id="Ditangani langsung oleh tim teknis berpengalaman di Padalarang, Bandung Barat tanpa perantara pihak ketiga.">
                                 Ditangani langsung oleh tim teknis berpengalaman di Padalarang, Bandung Barat tanpa perantara pihak ketiga.
                             </p>
@@ -513,7 +516,7 @@
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10">
             <div class="max-w-2xl mb-9">
                 <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="PRE-CONSTRUCTION EVALUATION" data-i18n-id="EVALUASI SEBELUM MEMULAI">EVALUASI SEBELUM MEMULAI</p>
-                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5" data-i18n-en="Avoid Common Pitfalls in Pool Construction" data-i18n-id="Hindari Kesalahan Teknis dalam Membangun Kolam Renang">Hindari Kesalahan Teknis dalam Membangun Kolam Renang</h2>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5" data-i18n-en="Avoid Common Pitfalls in Pool Construction" data-i18n-id="Hindari Kesalahan Teknis dalam Membangun Kolam Renang">Hindari Kesalahan Teknis dalam Membangun Kolam Renang</h2>
                 <p class="text-xs sm:text-sm text-[#556275] leading-relaxed mt-2" data-i18n-en="Many property owners face staggering repair costs because initial construction lacked proper circulation sizing and structural waterproofing methods." data-i18n-id="Banyak pemilik properti mengalami pembengkakan biaya perbaikan akibat pengerjaan awal tanpa perhitungan sirkulasi dan struktur kedap air yang tepat.">
                     Banyak pemilik properti mengalami pembengkakan biaya perbaikan akibat pengerjaan awal tanpa perhitungan sirkulasi dan struktur kedap air yang tepat.
                 </p>
@@ -597,7 +600,7 @@
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10 py-11 sm:py-12 relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
                 <h2
-                    class="font-serif text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
+                    class="font-display text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
                     data-i18n-en="Optimize Your Property with a Precision-Engineered Pool"
                     data-i18n-id="Wujudkan Kolam Renang Berkualitas &amp; Bebas Bocor Bersama Spesialis"
                 >
@@ -642,8 +645,8 @@
             <img alt="" aria-hidden="true" class="h-full w-auto object-contain" src="/images/brand/logo-dpp.png?v=1163858c" />
         </span>
         <span class="flex flex-col text-left">
-            <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+            <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
         </span>
     </span>                </a>
                 <p

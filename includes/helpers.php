@@ -372,8 +372,8 @@ function get_meta_catalog_items(): array
  */
 function render_brand_logo(string $size = 'default', bool $withLogo = false): string
 {
-    $titleClass = $size === 'sm' ? 'text-sm tracking-[0.14em]' : 'text-[15px] sm:text-[17px] tracking-[0.13em]';
-    $subClass = $size === 'sm' ? 'text-[9px] tracking-[0.22em]' : 'text-[9.5px] sm:text-[10px] tracking-[0.24em]';
+    $titleClass = $size === 'sm' ? 'text-sm tracking-[0.14em]' : 'text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]';
+    $subClass = $size === 'sm' ? 'text-[9px] tracking-[0.22em]' : 'text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]';
 
     if (!$withLogo) {
         return <<<HTML
@@ -486,7 +486,7 @@ function render_page_hero(
                 <span aria-hidden="true" class="w-6 h-[2px] rounded-full bg-gold-400"></span>
                 <p class="text-gold-400 text-xs font-bold uppercase tracking-[0.18em]" data-i18n-en="{$eyebrowEnEsc}" data-i18n-id="{$eyebrowIdEsc}">{$eyebrowIdEsc}</p>
             </div>
-            <h1 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="{$titleEnEsc}" data-i18n-id="{$titleIdEsc}">
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="{$titleEnEsc}" data-i18n-id="{$titleIdEsc}">
                 {$titleIdEsc}
             </h1>
             <p class="text-white/80 text-sm sm:text-base leading-relaxed mt-4 max-w-2xl" data-i18n-en="{$subtitleEnEsc}" data-i18n-id="{$subtitleIdEsc}">

@@ -42,7 +42,7 @@ $navItems = [
         </nav>
 
         <!-- Right CTA & Language Selector -->
-        <div class="flex items-center gap-2.5 shrink-0">
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
             <a
                 class="hidden sm:inline-flex items-center justify-center gap-2 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs px-4 h-10 rounded-md shadow-sm transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-300 focus:ring-offset-2 focus:ring-offset-navy-900"
                 href="<?= e(dpp_wa_url('Halo Dunia Pool & Pond, saya ingin berkonsultasi mengenai kebutuhan proyek kolam renang.')) ?>"
@@ -59,7 +59,7 @@ $navItems = [
                     aria-expanded="false"
                     aria-haspopup="true"
                     aria-label="Pilih bahasa"
-                    class="inline-flex items-center justify-center gap-2 h-10 px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                    class="inline-flex items-center justify-center gap-1.5 sm:gap-2 h-10 px-2.5 sm:px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
                     id="langDropdownBtn"
                     type="button"
                 >

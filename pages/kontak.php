@@ -46,7 +46,7 @@ require __DIR__ . '/../includes/header.php';
             <!-- Kolom Kiri: Informasi Kantor & Google Maps -->
             <div class="lg:col-span-5 space-y-6">
                 <div class="bg-navy-900 text-white rounded-2xl p-7 sm:p-8 space-y-5 shadow-lg">
-                    <h2 class="font-serif text-2xl font-semibold text-gold-400" data-i18n-en="Office &amp; Business Location" data-i18n-id="Kantor &amp; Lokasi Usaha">Kantor &amp; Lokasi Usaha</h2>
+                    <h2 class="font-display text-2xl font-semibold text-gold-400" data-i18n-en="Office &amp; Business Location" data-i18n-id="Kantor &amp; Lokasi Usaha">Kantor &amp; Lokasi Usaha</h2>
                     <div class="space-y-4 text-xs sm:text-sm text-white/80">
                         <div>
                             <p class="text-white font-semibold mb-1" data-i18n-en="Official Address" data-i18n-id="Alamat Resmi">Alamat Resmi</p>
@@ -115,7 +115,7 @@ require __DIR__ . '/../includes/header.php';
             <div class="lg:col-span-7 bg-white border border-[#EAE5DC] rounded-2xl p-7 sm:p-9 shadow-card-soft">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 border-b border-[#EFECE5]">
                     <div>
-                        <h2 class="font-serif text-2xl font-semibold text-navy-900" data-i18n-en="Technical Consultation &amp; Survey Form" data-i18n-id="Formulir Konsultasi &amp; Survei Teknis">Formulir Konsultasi &amp; Survei Teknis</h2>
+                        <h2 class="font-display text-2xl font-semibold text-navy-900" data-i18n-en="Technical Consultation &amp; Survey Form" data-i18n-id="Formulir Konsultasi &amp; Survei Teknis">Formulir Konsultasi &amp; Survei Teknis</h2>
                         <p class="text-xs sm:text-sm text-[#556275] mt-1" data-i18n-en="Fill in your property specifications or equipment requirements to connect directly with official WhatsApp." data-i18n-id="Isi ringkas spesifikasi lahan atau kebutuhan peralatan untuk terhubung langsung ke WhatsApp resmi.">Isi ringkas spesifikasi lahan atau kebutuhan peralatan untuk terhubung langsung ke WhatsApp resmi.</p>
                     </div>
                     <span class="px-3 py-1 rounded-md bg-[#FCF9F2] border border-[#EADAB8] text-[11px] font-bold uppercase tracking-wider text-gold-700 self-start sm:self-auto shrink-0" data-i18n-en="Official WhatsApp" data-i18n-id="WhatsApp Resmi">

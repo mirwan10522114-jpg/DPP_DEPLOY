@@ -35,7 +35,7 @@ require __DIR__ . '/../includes/header.php';
         <div class="bg-white border border-[#EAE5DC] rounded-2xl p-7 sm:p-10 shadow-card-soft space-y-5">
             <?php if ($legalMode === 'sitemap'): ?>
                 <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600">PETA SITUS</p>
-                <h1 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900">Sitemap Dunia Pool &amp; Pond</h1>
+                <h1 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900">Sitemap Dunia Pool &amp; Pond</h1>
                 <ul class="space-y-2.5 text-sm text-navy-900 pt-2">
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/')) ?>">Beranda — Dunia Pool &amp; Pond (Sejak 1997)</a></li>
                     <li><a class="hover:text-gold-600 font-medium underline" href="<?= e(app_url('/tentang-kami')) ?>">Tentang Kami — Profil, Visi Misi &amp; Standar Teknis</a></li>
@@ -51,7 +51,7 @@ require __DIR__ . '/../includes/header.php';
                 </ul>
             <?php elseif ($legalMode === 'terms'): ?>
                 <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600">DOKUMEN LAYANAN</p>
-                <h1 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900">Ketentuan Layanan</h1>
+                <h1 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900">Ketentuan Layanan</h1>
                 <p class="text-xs sm:text-sm text-[#556275]">Panduan umum konsultasi teknis, pengadaan peralatan, dan pengerjaan proyek konstruksi kolam renang Dunia Pool &amp; Pond.</p>
                 <div class="space-y-4 pt-2 text-sm text-[#4A5668] leading-relaxed">
                     <div>
@@ -69,7 +69,7 @@ require __DIR__ . '/../includes/header.php';
                 </div>
             <?php else: ?>
                 <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600">DOKUMEN PRIVASI</p>
-                <h1 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900">Kebijakan Privasi</h1>
+                <h1 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900">Kebijakan Privasi</h1>
                 <p class="text-xs sm:text-sm text-[#556275]">Penanganan informasi konsultasi teknis dan kontak resmi Dunia Pool &amp; Pond.</p>
                 <div class="space-y-4 pt-2 text-sm text-[#4A5668] leading-relaxed">
                     <div>

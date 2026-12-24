@@ -65,7 +65,7 @@ require __DIR__ . '/../includes/header.php';
                     KONSULTASI &amp; PENAWARAN HARGA RESMI WHATSAPP
                 </p>
                 <h1
-                    class="font-serif font-semibold text-2xl sm:text-4xl text-white leading-tight"
+                    class="font-display font-semibold text-2xl sm:text-4xl text-white leading-tight"
                     data-i18n-en="Selected Items &amp; Direct WhatsApp Quote Summary"
                     data-i18n-id="Ringkasan Item Pilihan &amp; Konsultasi Harga via WhatsApp"
                 >
@@ -92,7 +92,7 @@ require __DIR__ . '/../includes/header.php';
                     <div class="hidden bg-white border border-[#E5DFD3] rounded-2xl shadow-card-soft overflow-hidden" id="checkoutItemsPanel">
                         <div class="px-5 sm:px-6 py-4 border-b border-[#EFECE5] flex flex-wrap items-center justify-between gap-3">
                             <div>
-                                <h2 class="font-serif text-xl font-semibold text-navy-900" data-i18n-en="Selected Catalog Items" data-i18n-id="Daftar Item Pilihan Anda">Daftar Item Pilihan Anda</h2>
+                                <h2 class="font-display text-xl font-semibold text-navy-900" data-i18n-en="Selected Catalog Items" data-i18n-id="Daftar Item Pilihan Anda">Daftar Item Pilihan Anda</h2>
                                 <p class="text-xs text-[#4A5668] mt-0.5" id="checkoutItemsMeta">0 item dipilih</p>
                             </div>
                             <button
@@ -129,7 +129,7 @@ require __DIR__ . '/../includes/header.php';
                     <div class="bg-white border border-[#E5DFD3] rounded-2xl p-6 sm:p-8 shadow-card-soft space-y-5" id="checkoutEmptyPanel">
                         <div class="space-y-2">
                             <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#8A621F]" data-i18n-en="CONSULTATION READY" data-i18n-id="SIAP KONSULTASI">SIAP KONSULTASI</p>
-                            <h2 class="font-serif text-2xl font-semibold text-navy-900" data-i18n-en="No Catalog Items Selected Yet" data-i18n-id="Belum Ada Item Katalog yang Dipilih">Belum Ada Item Katalog yang Dipilih</h2>
+                            <h2 class="font-display text-2xl font-semibold text-navy-900" data-i18n-en="No Catalog Items Selected Yet" data-i18n-id="Belum Ada Item Katalog yang Dipilih">Belum Ada Item Katalog yang Dipilih</h2>
                             <p class="text-sm text-[#4A5668] leading-relaxed" data-i18n-en="Browse our 11 equipment categories or pick items from the quick catalog selector below to build a WhatsApp consultation summary, or chat directly with our team." data-i18n-id="Anda dapat memilih peralatan pada halaman Katalog Produk, menambahkan item lewat daftar cepat di bawah, atau langsung menghubungi tim kami melalui WhatsApp untuk konsultasi dan penawaran harga resmi.">
                                 Anda dapat memilih peralatan pada halaman Katalog Produk, menambahkan item lewat daftar cepat di bawah, atau langsung menghubungi tim kami melalui WhatsApp untuk konsultasi dan penawaran harga resmi.
                             </p>
@@ -169,7 +169,7 @@ require __DIR__ . '/../includes/header.php';
                     <div class="bg-white border border-[#E5DFD3] rounded-2xl p-5 sm:p-6 shadow-card-soft space-y-4">
                         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
                             <div>
-                                <h2 class="font-serif text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Add Another Product or Service" data-i18n-id="Tambah Item Produk atau Layanan Lain">Tambah Item Produk atau Layanan Lain</h2>
+                                <h2 class="font-display text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Add Another Product or Service" data-i18n-id="Tambah Item Produk atau Layanan Lain">Tambah Item Produk atau Layanan Lain</h2>
                                 <p class="text-xs text-[#4A5668] mt-0.5" data-i18n-en="Pick any item from our 21 official Meta catalog entries to include in your WhatsApp inquiry." data-i18n-id="Pilih item dari 21 kode katalog resmi untuk ditambahkan ke ringkasan konsultasi WhatsApp Anda.">
                                     Pilih item dari 21 kode katalog resmi untuk ditambahkan ke ringkasan konsultasi WhatsApp Anda.
                                 </p>
@@ -221,7 +221,7 @@ require __DIR__ . '/../includes/header.php';
                     <!-- Optional Customer Context Fields (Improves Quote Accuracy, Never Blocks WhatsApp Click) -->
                     <div class="bg-white border border-[#E5DFD3] rounded-2xl p-5 sm:p-6 shadow-card-soft space-y-4">
                         <div>
-                            <h2 class="font-serif text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Additional Details (Optional)" data-i18n-id="Detail Tambahan untuk Penawaran (Opsional)">Detail Tambahan untuk Penawaran (Opsional)</h2>
+                            <h2 class="font-display text-lg sm:text-xl font-semibold text-navy-900" data-i18n-en="Additional Details (Optional)" data-i18n-id="Detail Tambahan untuk Penawaran (Opsional)">Detail Tambahan untuk Penawaran (Opsional)</h2>
                             <p class="text-xs text-[#4A5668] mt-0.5" data-i18n-en="Fill in your name, city, or pool specifications if you want them automatically included in the WhatsApp message." data-i18n-id="Boleh dikosongkan. Jika diisi, data ini otomatis masuk ke pesan WhatsApp agar tim lebih cepat menyiapkan penawaran harga resmi.">
                                 Boleh dikosongkan. Jika diisi, data ini otomatis masuk ke pesan WhatsApp agar tim lebih cepat menyiapkan penawaran harga resmi.
                             </p>
@@ -266,7 +266,7 @@ require __DIR__ . '/../includes/header.php';
                     <div class="bg-navy-900 text-white rounded-2xl border border-gold-400/35 p-6 sm:p-7 shadow-card-hover space-y-5">
                         <div class="space-y-1.5 pb-4 border-b border-white/15">
                             <p class="text-gold-400 text-[11px] font-bold uppercase tracking-[0.14em]">TANPA PAYMENT GATEWAY</p>
-                            <h2 class="font-serif text-2xl font-semibold text-white">Ringkasan Konsultasi</h2>
+                            <h2 class="font-display text-2xl font-semibold text-white">Ringkasan Konsultasi</h2>
                         </div>
 
                         <!-- Mandatory Clear Business Notice -->
@@ -576,7 +576,7 @@ $pageScripts = '<script id="meta-catalog-data" type="application/json">' . $cata
                                         '<span class="px-2 py-0.5 rounded border text-[11px] font-mono font-bold ' + badgeColor + '">' + safeHtml(item.id) + '</span>' +
                                         '<span class="text-[11px] font-semibold text-[#8A621F]">' + safeHtml(item.type) + '</span>' +
                                     '</div>' +
-                                    '<h3 class="font-serif font-semibold text-base sm:text-[17px] text-navy-900 leading-snug">' + safeHtml(item.name) + '</h3>' +
+                                    '<h3 class="font-display font-semibold text-base sm:text-[17px] text-navy-900 leading-snug">' + safeHtml(item.name) + '</h3>' +
                                     '<div class="flex flex-wrap items-center gap-3 text-xs text-[#4A5668]">' +
                                         '<span>Harga: <strong class="text-navy-900">Tanya via WhatsApp</strong></span>' +
                                         (item.known ? '<a class="inline-flex items-center min-h-[44px] -my-2 text-navy-900 hover:text-[#8A621F] underline underline-offset-4 font-medium" href="' + safeHtml(item.href) + '">Lihat detail</a>' : '') +

@@ -48,7 +48,7 @@ require __DIR__ . '/../includes/header.php';
     <section class="py-16 sm:py-20 bg-white">
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div class="lg:col-span-7 space-y-5 text-sm sm:text-[15px] text-[#4A5668] leading-relaxed">
-                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n-en="Dunia Pool &amp; Pond Overview" data-i18n-id="Sekilas Dunia Pool &amp; Pond">Sekilas Dunia Pool &amp; Pond</h2>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n-en="Dunia Pool &amp; Pond Overview" data-i18n-id="Sekilas Dunia Pool &amp; Pond">Sekilas Dunia Pool &amp; Pond</h2>
                 <p data-i18n-en="Dunia Pool &amp; Pond was officially established on August 10, 1997 in Padalarang, West Bandung Regency, West Java. Starting as a dedicated local pool builder, we have continuously expanded to handle architectural &amp; circulation planning, reinforced concrete swimming pool and koi pond construction, pump room engineering, equipment procurement, routine maintenance, and after-sales service." data-i18n-id="Dunia Pool &amp; Pond berdiri resmi pada 10 Agustus 1997 di Padalarang, Kabupaten Bandung Barat, Jawa Barat. Berawal sebagai kontraktor kolam lokal, kami terus berkembang menangani perencanaan arsitektural &amp; sirkulasi, konstruksi sipil kolam renang dan kolam ikan hias, instalasi ruang mesin, pengadaan peralatan resmi, perawatan berkala, hingga dukungan purna jual.">
                     <strong class="text-navy-900">Dunia Pool &amp; Pond</strong> berdiri resmi pada <strong class="text-navy-900">10 Agustus 1997</strong> di Padalarang, Kabupaten Bandung Barat, Jawa Barat. Berawal sebagai kontraktor kolam lokal, kami terus berkembang menangani perencanaan arsitektural &amp; sirkulasi, konstruksi sipil kolam renang dan kolam ikan hias, instalasi ruang mesin, pengadaan peralatan resmi, perawatan berkala, hingga dukungan purna jual.
                 </p>
@@ -98,7 +98,7 @@ require __DIR__ . '/../includes/header.php';
                 <div class="bg-navy-900 text-white rounded-2xl p-7 sm:p-8 space-y-6 shadow-xl">
                     <div>
                         <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-400" data-i18n-en="Corporate Vision" data-i18n-id="Visi Perusahaan">Visi Perusahaan</span>
-                        <p class="font-serif text-lg font-medium text-white mt-2 leading-relaxed" data-i18n-en="To be Indonesia's most trusted pool and koi pond specialist partner, delivering zero-leak construction, energy-efficient circulation systems, and enduring after-sales technical support." data-i18n-id="Menjadi mitra spesialis kolam renang dan kolam hias terpercaya di Indonesia yang menghadirkan konstruksi bebas bocor, sirkulasi efisien, dan layanan purna jual berkesinambungan.">
+                        <p class="font-display text-lg font-medium text-white mt-2 leading-relaxed" data-i18n-en="To be Indonesia's most trusted pool and koi pond specialist partner, delivering zero-leak construction, energy-efficient circulation systems, and enduring after-sales technical support." data-i18n-id="Menjadi mitra spesialis kolam renang dan kolam hias terpercaya di Indonesia yang menghadirkan konstruksi bebas bocor, sirkulasi efisien, dan layanan purna jual berkesinambungan.">
                             Menjadi mitra spesialis kolam renang dan kolam hias terpercaya di Indonesia yang menghadirkan konstruksi bebas bocor, sirkulasi efisien, dan layanan purna jual berkesinambungan.
                         </p>
                     </div>
@@ -130,7 +130,7 @@ require __DIR__ . '/../includes/header.php';
                         </div>
                         <div class="sm:col-span-7 p-5 sm:p-6 flex flex-col justify-center space-y-2">
                             <p class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-gold-600">THE POOL SPECIALIST</p>
-                            <h3 class="font-serif font-semibold text-lg text-navy-900 leading-snug" data-i18n-en="Direct Field Practitioner Guidance" data-i18n-id="Pendampingan Langsung Praktisi Lapangan">Pendampingan Langsung Praktisi Lapangan</h3>
+                            <h3 class="font-display font-semibold text-lg text-navy-900 leading-snug" data-i18n-en="Direct Field Practitioner Guidance" data-i18n-id="Pendampingan Langsung Praktisi Lapangan">Pendampingan Langsung Praktisi Lapangan</h3>
                             <p class="text-xs text-[#556275] leading-relaxed" data-i18n-en="Handled directly by our experienced technical team in Padalarang, West Bandung without third-party middlemen." data-i18n-id="Ditangani langsung oleh tim teknis berpengalaman di Padalarang, Bandung Barat tanpa perantara pihak ketiga.">
                                 Ditangani langsung oleh tim teknis berpengalaman di Padalarang, Bandung Barat tanpa perantara pihak ketiga.
                             </p>
@@ -152,7 +152,7 @@ require __DIR__ . '/../includes/header.php';
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10">
             <div class="max-w-2xl mb-9">
                 <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="PRE-CONSTRUCTION EVALUATION" data-i18n-id="EVALUASI SEBELUM MEMULAI">EVALUASI SEBELUM MEMULAI</p>
-                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5" data-i18n-en="Avoid Common Pitfalls in Pool Construction" data-i18n-id="Hindari Kesalahan Teknis dalam Membangun Kolam Renang">Hindari Kesalahan Teknis dalam Membangun Kolam Renang</h2>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5" data-i18n-en="Avoid Common Pitfalls in Pool Construction" data-i18n-id="Hindari Kesalahan Teknis dalam Membangun Kolam Renang">Hindari Kesalahan Teknis dalam Membangun Kolam Renang</h2>
                 <p class="text-xs sm:text-sm text-[#556275] leading-relaxed mt-2" data-i18n-en="Many property owners face staggering repair costs because initial construction lacked proper circulation sizing and structural waterproofing methods." data-i18n-id="Banyak pemilik properti mengalami pembengkakan biaya perbaikan akibat pengerjaan awal tanpa perhitungan sirkulasi dan struktur kedap air yang tepat.">
                     Banyak pemilik properti mengalami pembengkakan biaya perbaikan akibat pengerjaan awal tanpa perhitungan sirkulasi dan struktur kedap air yang tepat.
                 </p>

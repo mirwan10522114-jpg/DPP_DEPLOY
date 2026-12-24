@@ -66,7 +66,7 @@ require __DIR__ . '/../includes/header.php';
                                 <span class="inline-block text-[11px] font-bold uppercase tracking-[0.16em] text-gold-400" data-i18n-en="3D DESIGN &amp; REALISTIC RENDERING" data-i18n-id="DESAIN 3D &amp; RENDER REALISTIS">
                                     DESAIN 3D &amp; RENDER REALISTIS
                                 </span>
-                                <h3 class="font-serif text-xl sm:text-2xl font-semibold text-white leading-snug" data-i18n-en="3D Visualization &amp; Pool View — TS Villa" data-i18n-id="Visualisasi 3D &amp; View Kolam TS Villa">
+                                <h3 class="font-display text-xl sm:text-2xl font-semibold text-white leading-snug" data-i18n-en="3D Visualization &amp; Pool View — TS Villa" data-i18n-id="Visualisasi 3D &amp; View Kolam TS Villa">
                                     Visualisasi 3D &amp; View Kolam TS Villa
                                 </h3>
                                 <p class="text-xs sm:text-sm text-white/75 leading-relaxed" data-i18n-en="Animated 3D architectural preview ranging from circulation piping schematics and balancing tank integration to full photorealistic night ambience." data-i18n-id="Pratinjau animasi desain 3D mulai dari skematik sistem perpipaan sirkulasi dan balancing tank hingga hasil render realistis suasana kolam siap pakai di malam hari.">
@@ -126,7 +126,7 @@ require __DIR__ . '/../includes/header.php';
                                 <span class="text-[#7A8596] font-medium">📍 <?= e($proj['location']) ?></span>
                             <?php endif; ?>
                         </div>
-                        <h2 class="font-serif text-xl sm:text-2xl font-semibold text-navy-900 leading-snug" data-i18n-en="<?= e($proj['title_en']) ?>" data-i18n-id="<?= e($proj['title']) ?>">
+                        <h2 class="font-display text-xl sm:text-2xl font-semibold text-navy-900 leading-snug" data-i18n-en="<?= e($proj['title_en']) ?>" data-i18n-id="<?= e($proj['title']) ?>">
                             <?= e($proj['title']) ?>
                         </h2>
                         <p class="text-sm text-[#4A5668] leading-relaxed" data-i18n-en="<?= e($proj['body_en'] ?? $proj['body']) ?>" data-i18n-id="<?= e($proj['body']) ?>">

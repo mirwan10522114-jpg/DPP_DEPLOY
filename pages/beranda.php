@@ -133,7 +133,7 @@ require __DIR__ . '/../includes/header.php';
                 >
                     The Pool Specialist — Build, Design, Maintenance &amp; Sales Sejak 1997
                 </p>
-                <h1 class="font-serif font-semibold text-3xl sm:text-4xl md:text-5xl lg:text-[52px] xl:text-[56px] text-white leading-[1.14] tracking-tight">
+                <h1 class="font-display font-semibold text-3xl sm:text-4xl md:text-5xl lg:text-[52px] xl:text-[56px] text-white leading-[1.14] tracking-tight">
                     <span class="sm:whitespace-nowrap inline-block" data-i18n-en="Professional Swimming Pool" data-i18n-id="Solusi Kolam Renang">Solusi Kolam Renang</span><br class="hidden sm:inline" />
                     <span class="sm:whitespace-nowrap inline-block"><span data-i18n-en="Engineering &amp; " data-i18n-id="Profesional &amp; ">Profesional &amp; </span><span class="text-gold-400" data-i18n-en="Solutions." data-i18n-id="Terpercaya.">Terpercaya.</span></span>
                 </h1>
@@ -302,21 +302,21 @@ require __DIR__ . '/../includes/header.php';
 
                         <h2 class="leading-[1.15] tracking-tight">
                             <span
-                                class="block font-serif font-medium text-xl sm:text-2xl lg:text-[27px] text-white/95"
+                                class="block font-display font-medium text-xl sm:text-2xl lg:text-[27px] text-white/95"
                                 data-i18n-en="Optimize Your Property &amp; Transform"
                                 data-i18n-id="Optimalkan Luasan Pekarangan Anda"
                             >
                                 Optimalkan Luasan Pekarangan Anda
                             </span>
                             <span
-                                class="block font-sans font-extrabold uppercase text-2xl sm:text-3xl lg:text-[36px] text-gold-400 tracking-tight mt-1"
+                                class="block font-sans font-extrabold uppercase text-2xl sm:text-3xl lg:text-[36px] text-gold-400 tracking-normal mt-1"
                                 data-i18n-en="INTO A FUNCTIONAL POOL"
                                 data-i18n-id="MENJADI KOLAM RENANG"
                             >
                                 MENJADI KOLAM RENANG
                             </span>
                             <span
-                                class="block font-serif italic font-semibold text-lg sm:text-xl lg:text-[23px] text-white/90 mt-0.5"
+                                class="block font-display italic font-semibold text-lg sm:text-xl lg:text-[23px] text-white/90 mt-0.5"
                                 data-i18n-en="Engineered with Precision Since 1997"
                                 data-i18n-id="Fungsional, Estetis &amp; Bebas Bocor"
                             >
@@ -457,10 +457,10 @@ require __DIR__ . '/../includes/header.php';
                         <span class="font-sans font-extrabold text-xl sm:text-2xl lg:text-[26px] text-white tracking-[0.08em] uppercase leading-none mt-3" style="text-shadow: 0 2px 10px rgba(4, 12, 24, 0.85);">
                             DUNIA POOL &amp; POND
                         </span>
-                        <span class="font-serif italic font-bold text-base sm:text-lg text-gold-300 leading-tight mt-1" style="text-shadow: 0 2px 8px rgba(4, 12, 24, 0.85);">
+                        <span class="font-display italic font-bold text-base sm:text-lg text-gold-300 leading-tight mt-1" style="text-shadow: 0 2px 8px rgba(4, 12, 24, 0.85);">
                             The Pool Specialist
                         </span>
-                        <span class="font-serif font-semibold text-xs sm:text-[13px] text-white/90 tracking-wide mt-0.5" style="text-shadow: 0 1px 6px rgba(4, 12, 24, 0.85);">
+                        <span class="font-display font-semibold text-xs sm:text-[13px] text-white/90 tracking-wide mt-0.5" style="text-shadow: 0 1px 6px rgba(4, 12, 24, 0.85);">
                             Build, Design, Maintenance &amp; Sales
                         </span>
                         <span
@@ -543,7 +543,7 @@ require __DIR__ . '/../includes/header.php';
                         PROFIL PERUSAHAAN
                     </p>
                     <h2
-                        class="font-serif font-semibold text-2xl sm:text-3xl lg:text-[32px] text-navy-900 leading-[1.22] mt-2"
+                        class="font-display font-semibold text-2xl sm:text-3xl lg:text-[32px] text-navy-900 leading-[1.22] mt-2"
                         data-i18n-en="One Specialist for Every Pool Requirement"
                         data-i18n-id="Satu Spesialis untuk Berbagai Kebutuhan Kolam"
                     >
@@ -575,7 +575,7 @@ require __DIR__ . '/../includes/header.php';
                                 <?= render_icon($pil['icon'], 'w-6 h-6') ?>
                             </div>
                             <h3
-                                class="font-serif font-bold text-lg text-navy-900 mb-2.5"
+                                class="font-display font-bold text-lg text-navy-900 mb-2.5"
                                 data-i18n-en="<?= e($pil['title_en']) ?>"
                                 data-i18n-id="<?= e($pil['title']) ?>"
                             >
@@ -608,7 +608,7 @@ require __DIR__ . '/../includes/header.php';
                         LINGKUP LAYANAN KAMI
                     </p>
                     <h2
-                        class="font-serif font-semibold text-2xl sm:text-3xl lg:text-[32px] text-navy-900 leading-tight mt-1.5"
+                        class="font-display font-semibold text-2xl sm:text-3xl lg:text-[32px] text-navy-900 leading-tight mt-1.5"
                         data-i18n-en="All 8 Integrated Services. One Engineering Standard."
                         data-i18n-id="8 Layanan Terpadu untuk Setiap Tahap Kolam Anda."
                     >
@@ -693,7 +693,7 @@ require __DIR__ . '/../includes/header.php';
                         PORTOFOLIO PROYEK
                     </p>
                     <h2
-                        class="font-serif font-semibold text-2xl sm:text-3xl lg:text-[31px] text-navy-900 leading-tight mt-1.5"
+                        class="font-display font-semibold text-2xl sm:text-3xl lg:text-[31px] text-navy-900 leading-tight mt-1.5"
                         data-i18n-en="Representative Pool Construction &amp; Renovation Projects"
                         data-i18n-id="Dokumentasi Pekerjaan Konstruksi, Renovasi &amp; Ruang Mesin"
                     >
@@ -797,7 +797,7 @@ require __DIR__ . '/../includes/header.php';
                             PENGADAAN PERALATAN &amp; KIMIA
                         </p>
                         <h2
-                            class="font-serif font-semibold text-2xl sm:text-3xl lg:text-[31px] text-navy-900 leading-tight mt-1.5"
+                            class="font-display font-semibold text-2xl sm:text-3xl lg:text-[31px] text-navy-900 leading-tight mt-1.5"
                             data-i18n-en="Complete Pool Equipment, Chemicals &amp; Spare Parts"
                             data-i18n-id="Peralatan Orisinil untuk Melengkapi Sistem Kolam Anda"
                         >
@@ -831,7 +831,7 @@ require __DIR__ . '/../includes/header.php';
                             <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
                                 <div>
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600" data-i18n-en="Category <?= e($cat['num']) ?>" data-i18n-id="Kategori <?= e($cat['num']) ?>">Kategori <?= e($cat['num']) ?></p>
-                                    <h3 class="font-serif text-lg font-bold text-navy-900 group-hover:text-gold-600 transition-colors mt-1 leading-snug" data-i18n-en="<?= e($cat['name_en']) ?>" data-i18n-id="<?= e($cat['name_id']) ?>"><?= e($cat['name_id']) ?></h3>
+                                    <h3 class="font-display text-lg font-bold text-navy-900 group-hover:text-gold-600 transition-colors mt-1 leading-snug" data-i18n-en="<?= e($cat['name_en']) ?>" data-i18n-id="<?= e($cat['name_id']) ?>"><?= e($cat['name_id']) ?></h3>
                                     <p class="text-xs sm:text-[13px] text-[#5D697A] leading-relaxed mt-2" data-i18n-en="<?= e($cat['short_desc_en'] ?? $cat['short_desc']) ?>" data-i18n-id="<?= e($cat['short_desc']) ?>"><?= e($cat['short_desc']) ?></p>
                                 </div>
                                 <div class="mt-4 pt-3.5 border-t border-[#F0ECE2] flex items-center justify-between text-xs font-bold text-navy-900 group-hover:text-gold-600 transition-colors">
@@ -855,7 +855,7 @@ require __DIR__ . '/../includes/header.php';
                         MITRA MEREK PENGADAAN
                     </p>
                     <h3
-                        class="font-serif font-semibold text-xl sm:text-2xl text-navy-900 mt-1"
+                        class="font-display font-semibold text-xl sm:text-2xl text-navy-900 mt-1"
                         data-i18n-en="15 Trusted Equipment, Chemical &amp; Mosaic Brands"
                         data-i18n-id="15 Merek Peralatan, Kimia &amp; Material Kolam Resmi"
                     >

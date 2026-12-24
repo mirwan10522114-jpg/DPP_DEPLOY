@@ -113,7 +113,7 @@ require __DIR__ . '/../includes/header.php';
                         <span class="px-2 py-0.5 rounded bg-gold-400/15 border border-gold-400/45 font-mono font-bold text-gold-300" id="meta-item-code"></span>
                         <span class="text-white/75">Item Katalog Meta</span>
                     </div>
-                    <h2 class="font-serif text-lg sm:text-xl font-semibold text-white" id="meta-item-name"></h2>
+                    <h2 class="font-display text-lg sm:text-xl font-semibold text-white" id="meta-item-name"></h2>
                     <p class="text-xs text-white/80">Harga resmi menyesuaikan merek dan spesifikasi kolam. Silakan lanjut ke ringkasan konsultasi atau chat WhatsApp langsung.</p>
                 </div>
                 <div class="flex flex-wrap items-center gap-2.5 shrink-0">
@@ -252,7 +252,7 @@ require __DIR__ . '/../includes/header.php';
                                     <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-gold-600 mb-1" data-i18n-en="<?= e($prod['category_en']) ?>" data-i18n-id="<?= e($prod['category_id']) ?>">
                                         <?= e($prod['category_en']) ?>
                                     </p>
-                                    <h2 class="font-serif font-bold text-lg text-navy-900 leading-snug" data-i18n-en="<?= e($prod['title_en']) ?>" data-i18n-id="<?= e($prod['title']) ?>">
+                                    <h2 class="font-display font-bold text-lg text-navy-900 leading-snug" data-i18n-en="<?= e($prod['title_en']) ?>" data-i18n-id="<?= e($prod['title']) ?>">
                                         <?= e($prod['title']) ?>
                                     </h2>
                                     <p class="text-xs text-[#7A8596] mt-0.5 italic" data-i18n-en="<?= e($prod['title']) ?>" data-i18n-id="<?= e($prod['title_en']) ?>"><?= e($prod['title_en']) ?></p>
@@ -332,7 +332,7 @@ require __DIR__ . '/../includes/header.php';
             <!-- Empty State -->
             <div class="hidden py-14 px-6 text-center bg-white border border-[#EAE5DC] rounded-2xl shadow-card-soft" id="empty-state">
                 <p class="text-xs font-bold uppercase tracking-widest text-gold-600 mb-1" data-i18n-en="CATALOG SEARCH" data-i18n-id="PENCARIAN KATALOG">PENCARIAN KATALOG</p>
-                <h3 class="font-serif text-2xl font-semibold text-navy-900" data-i18n-en="Product Not Found" data-i18n-id="Produk Tidak Ditemukan">Produk Tidak Ditemukan</h3>
+                <h3 class="font-display text-2xl font-semibold text-navy-900" data-i18n-en="Product Not Found" data-i18n-id="Produk Tidak Ditemukan">Produk Tidak Ditemukan</h3>
                 <p class="text-xs sm:text-sm text-[#556275] max-w-md mx-auto mt-2 mb-5" data-i18n-en="No categories or brands match your search keywords. Please reset filters or contact our technical team for specific equipment inquiries." data-i18n-id="Tidak ada kategori atau merek yang sesuai kata kunci Anda. Silakan reset filter atau tanyakan tipe unit spesifik langsung kepada tim teknis kami.">
                     Tidak ada kategori atau merek yang sesuai kata kunci Anda. Silakan reset filter atau tanyakan tipe unit spesifik langsung kepada tim teknis kami.
                 </p>
@@ -345,7 +345,7 @@ require __DIR__ . '/../includes/header.php';
             <div class="bg-white border border-[#EAE5DC] rounded-2xl p-6 sm:p-8 shadow-card-soft">
                 <div class="mb-6">
                     <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="OFFICIAL PROCUREMENT PARTNERS" data-i18n-id="MITRA PENGADAAN RESMI">MITRA PENGADAAN RESMI</p>
-                    <h2 class="font-serif text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="15 Authorized Equipment &amp; Material Brands" data-i18n-id="Daftar 15 Merek Peralatan &amp; Material Pengadaan">
+                    <h2 class="font-display text-2xl font-semibold text-navy-900 mt-1" data-i18n-en="15 Authorized Equipment &amp; Material Brands" data-i18n-id="Daftar 15 Merek Peralatan &amp; Material Pengadaan">
                         Daftar 15 Merek Peralatan &amp; Material Pengadaan
                     </h2>
                     <p class="text-xs sm:text-sm text-[#556275] mt-1" data-i18n-en="Dunia Pool &amp; Pond partners directly with official distributor networks to guarantee genuine pumps, filters, chemicals, mosaics, and certified spare parts." data-i18n-id="Dunia Pool &amp; Pond bermitra dengan jaringan distribusi resmi untuk memastikan keaslian unit pompa, filter, kimia, mozaik, dan suku cadang.">

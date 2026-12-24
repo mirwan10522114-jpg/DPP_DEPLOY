@@ -53,10 +53,10 @@ $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selecti
     <script type="application/ld+json"><?= json_encode($schemaItem, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
 <?php endforeach; ?>
 
-    <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Corporate UI Sans) -->
+    <!-- Google Fonts: Archivo (satu keluarga; judul memakai lebar 110%) -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..112,400..700;1,100..112,400..700&amp;display=swap" rel="stylesheet" />
 
     <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
     <script>
@@ -85,8 +85,8 @@ $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selecti
                         }
                     },
                     fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'Cambria', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+                        display: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
+                        sans: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
                     },
                     boxShadow: {
                         'card-soft': '0 4px 24px rgba(9, 24, 43, 0.045)',
@@ -99,6 +99,9 @@ $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selecti
     <style>
         a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
             cursor: pointer;
+        }
+        .font-display {
+            font-stretch: 110%;
         }
         button:disabled, input:disabled, select:disabled, textarea:disabled {
             cursor: not-allowed;

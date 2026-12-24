@@ -17,7 +17,7 @@ require __DIR__ . '/../includes/header.php';
 <main class="flex-grow py-20 bg-cream-50 flex items-center justify-center" id="main-content">
     <div class="max-w-md w-full mx-auto px-5 text-center space-y-4">
         <p class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">HTTP 404</p>
-        <h1 class="font-serif text-3xl font-semibold text-navy-900">Halaman Tidak Ditemukan</h1>
+        <h1 class="font-display text-3xl font-semibold text-navy-900">Halaman Tidak Ditemukan</h1>
         <p class="text-sm text-[#556275] leading-relaxed">
             Maaf, halaman yang Anda tuju tidak tersedia atau telah dipindahkan di situs resmi Dunia Pool &amp; Pond.
         </p>

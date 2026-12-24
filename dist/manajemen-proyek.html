@@ -32,10 +32,10 @@
     <link href="/images/brand/favicon-dpp.png?v=b26736a7" rel="icon" type="image/png" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://www.duniapoolandpond.my.id/"},{"@type":"ListItem","position":2,"name":"Manajemen Proyek","item":"https://www.duniapoolandpond.my.id/manajemen-proyek"}]}</script>
 
-    <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Corporate UI Sans) -->
+    <!-- Google Fonts: Archivo (satu keluarga; judul memakai lebar 110%) -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..112,400..700;1,100..112,400..700&amp;display=swap" rel="stylesheet" />
 
     <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
     <script>
@@ -64,8 +64,8 @@
                         }
                     },
                     fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'Cambria', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+                        display: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
+                        sans: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
                     },
                     boxShadow: {
                         'card-soft': '0 4px 24px rgba(9, 24, 43, 0.045)',
@@ -78,6 +78,9 @@
     <style>
         a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
             cursor: pointer;
+        }
+        .font-display {
+            font-stretch: 110%;
         }
         button:disabled, input:disabled, select:disabled, textarea:disabled {
             cursor: not-allowed;
@@ -126,8 +129,8 @@
         <!-- Brand Logo -->
         <a aria-label="Dunia Pool &amp; Pond — Beranda" class="shrink-0 rounded-md focus:outline-none focus:ring-2 focus:ring-gold-400 focus:ring-offset-2 focus:ring-offset-navy-900" href="/">
                 <span class="inline-flex flex-col text-left select-none">
-        <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+        <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+        <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
     </span>        </a>
 
         <!-- Desktop Navigation -->
@@ -200,7 +203,7 @@
                     </nav>
 
         <!-- Right CTA & Language Selector -->
-        <div class="flex items-center gap-2.5 shrink-0">
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
             <a
                 class="hidden sm:inline-flex items-center justify-center gap-2 bg-gold-400 hover:bg-gold-300 text-navy-950 font-semibold text-xs px-4 h-10 rounded-md shadow-sm transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-300 focus:ring-offset-2 focus:ring-offset-navy-900"
                 href="https://wa.me/6282118075560?text=Halo%20Dunia%20Pool%20%26%20Pond%2C%20saya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20proyek%20kolam%20renang."
@@ -216,7 +219,7 @@
                     aria-expanded="false"
                     aria-haspopup="true"
                     aria-label="Pilih bahasa"
-                    class="inline-flex items-center justify-center gap-2 h-10 px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                    class="inline-flex items-center justify-center gap-1.5 sm:gap-2 h-10 px-2.5 sm:px-3 rounded-md border border-white/25 hover:border-gold-400/70 text-white text-xs font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gold-400"
                     id="langDropdownBtn"
                     type="button"
                 >
@@ -398,7 +401,7 @@
                 <span aria-hidden="true" class="w-6 h-[2px] rounded-full bg-gold-400"></span>
                 <p class="text-gold-400 text-xs font-bold uppercase tracking-[0.18em]" data-i18n-en="PROJECT MANAGEMENT &amp; SOP" data-i18n-id="SOP &amp; KONTROL KUALITAS">SOP &amp; KONTROL KUALITAS</p>
             </div>
-            <h1 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="Structured 7-Stage Swimming Pool Project Management" data-i18n-id="Manajemen Proyek Kolam Renang Terukur &amp; Bergaransi">
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight max-w-3xl" data-i18n-en="Structured 7-Stage Swimming Pool Project Management" data-i18n-id="Manajemen Proyek Kolam Renang Terukur &amp; Bergaransi">
                 Manajemen Proyek Kolam Renang Terukur &amp; Bergaransi
             </h1>
             <p class="text-white/80 text-sm sm:text-base leading-relaxed mt-4 max-w-2xl" data-i18n-en="Every phase is systematically executed with detailed engineering documentation, hydrostatic pressure testing, leak immersion testing, and a transparent schedule." data-i18n-id="Setiap tahapan dikerjakan secara sistematis dengan dokumentasi teknis, uji tekan perpipaan, uji rendam kebocoran, dan jadwal yang transparan.">
@@ -412,17 +415,17 @@
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
                 <div class="p-6 rounded-xl bg-cream-50 border border-[#EFECE5]">
                     <p class="text-xs font-bold uppercase tracking-wider text-gold-600" data-i18n-en="Structured Workflow" data-i18n-id="Tahapan Terstruktur">Tahapan Terstruktur</p>
-                    <p class="font-serif text-3xl font-bold text-navy-900 mt-2" data-i18n-en="7 SOP Stages" data-i18n-id="7 Tahap SOP">7 Tahap SOP</p>
+                    <p class="font-display text-3xl font-bold text-navy-900 mt-2" data-i18n-en="7 SOP Stages" data-i18n-id="7 Tahap SOP">7 Tahap SOP</p>
                     <p class="text-xs text-[#556275] mt-1" data-i18n-en="Site survey, 3D design, construction &amp; quality control" data-i18n-id="Survei, desain 3D, konstruksi &amp; kontrol mutu">Survei, desain 3D, konstruksi &amp; kontrol mutu</p>
                 </div>
                 <div class="p-6 rounded-xl bg-cream-50 border border-[#EFECE5]">
                     <p class="text-xs font-bold uppercase tracking-wider text-gold-600" data-i18n-en="Plumbing Pressure Test" data-i18n-id="Pengujian Jalur Pipa">Pengujian Jalur Pipa</p>
-                    <p class="font-serif text-3xl font-bold text-navy-900 mt-2">2.5 – 3.0 Bar</p>
+                    <p class="font-display text-3xl font-bold text-navy-900 mt-2">2.5 – 3.0 Bar</p>
                     <p class="text-xs text-[#556275] mt-1" data-i18n-en="Hydrostatic pressure testing before concrete pour" data-i18n-id="Hydrostatic pressure test sebelum pengecoran">Hydrostatic pressure test sebelum pengecoran</p>
                 </div>
                 <div class="p-6 rounded-xl bg-cream-50 border border-[#EFECE5]">
                     <p class="text-xs font-bold uppercase tracking-wider text-gold-600" data-i18n-en="Leak Testing &amp; Handover" data-i18n-id="Uji Kebocoran &amp; Serah Terima">Uji Kebocoran &amp; Serah Terima</p>
-                    <p class="font-serif text-3xl font-bold text-navy-900 mt-2" data-i18n-en="3 × 24 Hours" data-i18n-id="3 × 24 Jam">3 × 24 Jam</p>
+                    <p class="font-display text-3xl font-bold text-navy-900 mt-2" data-i18n-en="3 × 24 Hours" data-i18n-id="3 × 24 Jam">3 × 24 Jam</p>
                     <p class="text-xs text-[#556275] mt-1" data-i18n-en="Pool shell immersion test &amp; formal warranty certificate" data-i18n-id="Perendaman bak kolam &amp; sertifikat garansi resmi">Perendaman bak kolam &amp; sertifikat garansi resmi</p>
                 </div>
             </div>
@@ -430,7 +433,7 @@
             <!-- 7 Tahap SOP Manajemen Proyek -->
             <div>
                 <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="EXECUTION WORKFLOW" data-i18n-id="ALUR PELAKSANAAN">ALUR PELAKSANAAN</p>
-                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5 mb-6" data-i18n-en="Dunia Pool &amp; Pond 7-Stage Project Management SOP" data-i18n-id="7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond">7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond</h2>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900 mt-1.5 mb-6" data-i18n-en="Dunia Pool &amp; Pond 7-Stage Project Management SOP" data-i18n-id="7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond">7 Tahapan Manajemen Proyek Dunia Pool &amp; Pond</h2>
                 <div class="divide-y divide-[#EFECE5] border border-[#EFECE5] rounded-2xl overflow-hidden shadow-card-soft">
                                             <div class="p-6 sm:p-7 flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white hover:bg-cream-50/70 transition-colors">
                             <div class="flex items-start gap-4 max-w-3xl">
@@ -531,7 +534,7 @@
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
                     <div class="lg:col-span-4 space-y-4">
                         <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600" data-i18n-en="TECHNICAL FAQ" data-i18n-id="TANYA JAWAB TEKNIS">TANYA JAWAB TEKNIS</p>
-                        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 leading-snug" data-i18n-en="Frequently Asked Questions (FAQ)" data-i18n-id="Pertanyaan yang Sering Diajukan (FAQ)">
+                        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-navy-900 leading-snug" data-i18n-en="Frequently Asked Questions (FAQ)" data-i18n-id="Pertanyaan yang Sering Diajukan (FAQ)">
                             Pertanyaan yang Sering Diajukan (FAQ)
                         </h2>
                         <p class="text-xs sm:text-sm text-[#556275] leading-relaxed" data-i18n-en="Information regarding new pool inquiries, leak renovations, pump &amp; filter sizing calculations, and our service coverage areas." data-i18n-id="Informasi seputar konsultasi proyek baru, renovasi kebocoran, perhitungan kapasitas pompa &amp; filter, hingga cakupan wilayah layanan kami.">
@@ -539,7 +542,7 @@
                         </p>
                         <div class="p-6 rounded-2xl bg-navy-900 text-white space-y-3.5 shadow-lg">
                             <p class="text-[11px] font-bold uppercase tracking-widest text-gold-400" data-i18n-en="Technical Consultation Desk" data-i18n-id="Meja Konsultasi Teknis">Meja Konsultasi Teknis</p>
-                            <h3 class="font-serif text-lg font-semibold" data-i18n-en="Need Volume Calculations &amp; BOQ?" data-i18n-id="Butuh Hitungan Kubikasi &amp; RAB?">Butuh Hitungan Kubikasi &amp; RAB?</h3>
+                            <h3 class="font-display text-lg font-semibold" data-i18n-en="Need Volume Calculations &amp; BOQ?" data-i18n-id="Butuh Hitungan Kubikasi &amp; RAB?">Butuh Hitungan Kubikasi &amp; RAB?</h3>
                             <p class="text-xs text-white/75 leading-relaxed" data-i18n-en="Contact our senior technical team in Padalarang, West Bandung directly to evaluate your land dimensions." data-i18n-id="Hubungi langsung tim teknisi kami di Padalarang, Bandung Barat untuk evaluasi ukuran lahan Anda.">
                                 Hubungi langsung tim teknisi kami di Padalarang, Bandung Barat untuk evaluasi ukuran lahan Anda.
                             </p>
@@ -651,7 +654,7 @@
         <div class="max-w-[1260px] mx-auto px-5 sm:px-8 lg:px-10 py-11 sm:py-12 relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
                 <h2
-                    class="font-serif text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
+                    class="font-display text-xl sm:text-2xl lg:text-[27px] font-semibold text-gold-400 leading-snug"
                     data-i18n-en="Optimize Your Property with a Precision-Engineered Pool"
                     data-i18n-id="Wujudkan Kolam Renang Berkualitas &amp; Bebas Bocor Bersama Spesialis"
                 >
@@ -696,8 +699,8 @@
             <img alt="" aria-hidden="true" class="h-full w-auto object-contain" src="/images/brand/logo-dpp.png?v=1163858c" />
         </span>
         <span class="flex flex-col text-left">
-            <span class="font-sans font-bold text-white uppercase leading-none text-[15px] sm:text-[17px] tracking-[0.13em]">DUNIA POOL &amp; POND</span>
-            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
+            <span class="font-sans font-bold text-white uppercase leading-none text-sm sm:text-[17px] tracking-[0.11em] sm:tracking-[0.13em]">DUNIA POOL &amp; POND</span>
+            <span class="font-sans font-semibold text-gold-400/90 uppercase leading-none mt-1.5 text-[9.5px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em]">THE POOL SPECIALIST • 1997</span>
         </span>
     </span>                </a>
                 <p
