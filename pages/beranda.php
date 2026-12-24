@@ -639,6 +639,16 @@ require __DIR__ . '/../includes/header.php';
                 </a>
             </div>
 
+            <!-- Motif riak permukaan air, dipakai bersama oleh semua kartu layanan -->
+            <svg aria-hidden="true" class="absolute w-0 h-0" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="svcRipple" width="132" height="34" patternUnits="userSpaceOnUse">
+                        <path d="M0 9 C22 1, 44 1, 66 9 S110 17, 132 9" fill="none" stroke="#DFB465" stroke-opacity="0.34" stroke-width="1" />
+                        <path d="M0 26 C16 32, 30 32, 48 26 S92 18, 132 26" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1" />
+                    </pattern>
+                </defs>
+            </svg>
+
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
                 <?php foreach ($allServices as $svc): ?>
                     <article class="group rounded-2xl overflow-hidden bg-[#0B1C31] shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col">
@@ -658,13 +668,25 @@ require __DIR__ . '/../includes/header.php';
                             <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-[#0B1C31]/55 via-transparent to-transparent"></div>
                         </div>
 
+                        <!-- Badan kartu: gradasi navy, riak air, garis air emas di batas foto -->
+                        <div class="relative flex-1 flex flex-col">
+                            <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden" style="background: linear-gradient(165deg, #143052 0%, #0B1C31 52%, #081527 100%);">
+                                <svg class="absolute inset-0 w-full h-full" style="-webkit-mask-image: linear-gradient(120deg, transparent 22%, #000 100%); mask-image: linear-gradient(120deg, transparent 22%, #000 100%);">
+                                    <rect width="100%" height="100%" fill="url(#svcRipple)" />
+                                </svg>
+                            </div>
+                            <svg aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-full -mb-px w-full h-5" preserveAspectRatio="none" viewBox="0 0 400 20">
+                                <path d="M0 9 C52 -1, 100 1, 156 10 S282 21, 400 6 L400 20 L0 20 Z" fill="#143052" />
+                                <path d="M0 9 C52 -1, 100 1, 156 10 S282 21, 400 6" fill="none" stroke="#DFB465" stroke-width="2" vector-effect="non-scaling-stroke" />
+                            </svg>
+
                         <!-- Overlapping White Circular Sector Icon -->
-                        <div class="-mt-6 ml-5 w-11 h-11 rounded-full bg-white border border-[#EAE5DC] shadow-md flex items-center justify-center text-navy-900 relative z-10 shrink-0">
+                        <div class="-mt-6 ml-5 w-11 h-11 rounded-full bg-white border-2 border-gold-400 shadow-md flex items-center justify-center text-navy-900 relative z-10 shrink-0">
                             <?= render_icon($svc['icon'], 'w-5 h-5') ?>
                         </div>
 
                         <!-- Dark Navy Card Body -->
-                        <div class="px-5 pt-3.5 pb-5 flex-1 flex flex-col justify-between">
+                        <div class="relative px-5 pt-3.5 pb-5 flex-1 flex flex-col justify-between">
                             <div>
                                 <h3
                                     class="text-[15.5px] font-bold text-white leading-snug"
@@ -688,6 +710,7 @@ require __DIR__ . '/../includes/header.php';
                                 <span data-i18n-en="View Service" data-i18n-id="Lihat Layanan">Lihat Layanan</span>
                                 <?= render_icon('arrow-right', 'w-4 h-4 text-white/85 group-hover:translate-x-0.5 transition-transform') ?>
                             </a>
+                        </div>
                         </div>
                     </article>
                 <?php endforeach; ?>
