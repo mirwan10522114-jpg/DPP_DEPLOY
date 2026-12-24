@@ -347,7 +347,7 @@ require __DIR__ . '/../includes/header.php';
                             Baik lahan terbatas untuk plunge pool minimalis maupun pekarangan luas berkonsep overflow, tim kami membantu memetakan dimensi kolam, posisi ruang mesin, dan estimasi anggaran yang realistis sebelum konstruksi dimulai.
                         </p>
 
-                        <div class="pt-3 flex flex-col sm:flex-row sm:items-end justify-between gap-5">
+                        <div class="pt-3 flex flex-col xl:flex-row xl:items-end justify-between gap-5">
                             <a
                                 class="group inline-flex items-center gap-3 bg-gold-400 hover:bg-gold-300 text-navy-950 font-bold text-xs sm:text-[13px] uppercase tracking-wider h-12 pl-2 pr-6 rounded-full shadow-lg transition-all duration-200 self-start focus:outline-none focus:ring-2 focus:ring-gold-300 focus:ring-offset-2 focus:ring-offset-navy-900"
                                 href="<?= e(dpp_wa_url('Halo Dunia Pool & Pond, saya ingin berkonsultasi rancangan kolam renang untuk lahan saya.')) ?>"
@@ -360,7 +360,7 @@ require __DIR__ . '/../includes/header.php';
                                 <span data-i18n-en="Discuss Site Layout" data-i18n-id="Diskusikan Rancangan Lahan">Diskusikan Rancangan Lahan</span>
                             </a>
 
-                            <div class="sm:text-right">
+                            <div class="xl:text-right">
                                 <a class="block font-sans font-extrabold text-lg sm:text-[21px] text-gold-400 hover:text-gold-300 tracking-wide leading-none transition-colors" href="https://wa.me/6282118075560" rel="noopener noreferrer" target="_blank">
                                     0821-1807-5560
                                 </a>
