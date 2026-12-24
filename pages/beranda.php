@@ -204,8 +204,8 @@ require __DIR__ . '/../includes/header.php';
                     <div class="absolute inset-0" style="background: linear-gradient(115deg, rgba(7, 19, 34, 0.96) 0%, rgba(9, 24, 43, 0.89) 48%, rgba(12, 31, 56, 0.94) 100%);"></div>
                 </div>
 
-                <!-- Layer 2: Dynamic Gold & Thin White Geometric Shapes -->
-                <svg aria-hidden="true" class="pointer-events-none select-none absolute inset-0 w-full h-full z-0" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1260 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Layer 2: Dynamic Gold & Thin White Geometric Shapes (md ke atas; versi ponsel ada di kolom foto agar tidak menimpa teks) -->
+                <svg aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute inset-0 w-full h-full z-0" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1260 440" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
                         <linearGradient id="dppBannerGold" x1="0%" y1="0%" x2="100%" y2="100%">
                             <stop offset="0%" stop-color="#F0CB7E" />
@@ -219,8 +219,9 @@ require __DIR__ . '/../includes/header.php';
                     </defs>
 
                     <rect width="1260" height="440" fill="url(#dppGlowRight)" />
-                    <path d="M490 0 C505 58, 558 78, 622 52 C668 33, 708 14, 748 0 Z" fill="url(#dppBannerGold)" />
-                    <path d="M470 0 C488 74, 550 98, 630 66 C682 45, 725 20, 772 0" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.35" />
+                    <!-- Lengkung atas hanya di xl: di layar lebih sempit posisinya jatuh di belakang label & judul -->
+                    <path class="hidden xl:block" d="M490 0 C505 58, 558 78, 622 52 C668 33, 708 14, 748 0 Z" fill="url(#dppBannerGold)" />
+                    <path class="hidden xl:block" d="M470 0 C488 74, 550 98, 630 66 C682 45, 725 20, 772 0" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.35" />
                     <path d="M0 352 L225 230 L275 440 L0 440 Z" fill="url(#dppBannerGold)" />
                     <circle cx="312" cy="278" r="142" fill="url(#dppBannerGold)" />
                     <line x1="0" y1="330" x2="202" y2="220" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.35" />
@@ -278,6 +279,20 @@ require __DIR__ . '/../includes/header.php';
                 <div class="relative z-10 grid grid-cols-1 md:grid-cols-12 items-center">
                     <div class="md:col-span-5 relative self-end flex justify-center md:justify-end pt-4 md:pt-2 px-4 md:pl-8 md:pr-1 order-2 md:order-1">
                         <?php if ($bannerCutoutImg !== ''): ?>
+                            <svg aria-hidden="true" class="md:hidden pointer-events-none select-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] max-w-none h-[360px] z-0" viewBox="0 0 800 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="dppBannerGoldMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#F0CB7E" />
+                                        <stop offset="55%" stop-color="#DFB465" />
+                                        <stop offset="100%" stop-color="#B8893A" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M0 370 L310 215 L342 370 Z" fill="url(#dppBannerGoldMobile)" />
+                                <circle cx="400" cy="212" r="122" fill="url(#dppBannerGoldMobile)" />
+                                <line x1="0" y1="350" x2="292" y2="204" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.35" />
+                                <path d="M302 114 A 138 138 0 0 1 536 236" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="1.35" />
+                                <line x1="510" y1="360" x2="800" y2="250" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.35" />
+                            </svg>
                             <img
                                 alt="Spesialis Konstruksi &amp; Konsultasi Lahan Dunia Pool &amp; Pond"
                                 class="relative z-10 w-[265px] sm:w-[310px] lg:w-[352px] h-auto object-contain object-bottom select-none"
