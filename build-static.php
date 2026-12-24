@@ -66,6 +66,32 @@ if (!is_dir($distDir) && !mkdir($distDir, 0775, true) && !is_dir($distDir)) {
     exit(1);
 }
 
+// CSS harus dibangun sebelum halaman dirender karena versinya (?v=) ikut tertulis di HTML.
+$cssToolDir = __DIR__ . '/tools/css';
+if (!is_dir($cssToolDir . '/node_modules')) {
+    fwrite(STDERR, "Alat CSS belum terpasang. Jalankan sekali: npm install --prefix tools/css\n");
+    exit(1);
+}
+passthru('npm run --silent build --prefix ' . escapeshellarg($cssToolDir), $cssExitCode);
+if ($cssExitCode !== 0) {
+    fwrite(STDERR, "Gagal membangun assets/css/site.css\n");
+    exit(1);
+}
+
+foreach (['css', 'fonts'] as $assetDir) {
+    $assetDist = $distDir . '/assets/' . $assetDir;
+    if (!is_dir($assetDist) && !mkdir($assetDist, 0775, true) && !is_dir($assetDist)) {
+        fwrite(STDERR, "Failed creating directory {$assetDist}\n");
+        exit(1);
+    }
+    foreach (glob(__DIR__ . '/assets/' . $assetDir . '/*') ?: [] as $assetFile) {
+        if (!copy($assetFile, $assetDist . '/' . basename($assetFile))) {
+            fwrite(STDERR, "Failed copying {$assetFile}\n");
+            exit(1);
+        }
+    }
+}
+
 $phpBin = escapeshellarg(PHP_BINARY);
 $script = escapeshellarg(__FILE__);
 

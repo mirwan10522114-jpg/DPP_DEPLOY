@@ -51,6 +51,17 @@ function app_url(string $path = '/'): string
 }
 
 /**
+ * URL aset lokal dengan versi dari isi berkas, agar aman di-cache lama.
+ */
+function asset_url(string $path): string
+{
+    $file = dirname(__DIR__) . $path;
+    $version = is_file($file) ? substr((string) md5_file($file), 0, 10) : '';
+
+    return app_url($path) . ($version !== '' ? '?v=' . $version : '');
+}
+
+/**
  * Escape string aman untuk HTML.
  */
 function e(string $value): string

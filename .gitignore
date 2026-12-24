@@ -5,3 +5,4 @@ dist/video/
 Thumbs.db
 Desktop.ini
 *.log
+tools/css/node_modules/

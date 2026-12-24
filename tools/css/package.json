@@ -1,0 +1,13 @@
+{
+  "name": "dpp-css",
+  "private": true,
+  "description": "Membangun assets/css/site.css dari kelas Tailwind di pages/ dan includes/",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i input.css -o ../../assets/css/site.css --minify"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "5.3.1",
+    "@tailwindcss/forms": "0.5.10",
+    "tailwindcss": "3.4.17"
+  }
+}

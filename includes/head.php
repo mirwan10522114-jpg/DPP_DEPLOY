@@ -53,49 +53,8 @@ $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selecti
     <script type="application/ld+json"><?= json_encode($schemaItem, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
 <?php endforeach; ?>
 
-    <!-- Google Fonts: Archivo (satu keluarga; judul memakai lebar 110%) -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..112,400..700;1,100..112,400..700&amp;display=swap" rel="stylesheet" />
-
-    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        navy: {
-                            950: '#071322',
-                            900: '#09182B',
-                            850: '#0A1C32',
-                            800: '#0E223B',
-                            700: '#162F4F',
-                        },
-                        gold: {
-                            300: '#EDD093',
-                            400: '#DFB465',
-                            500: '#CFA04E',
-                            600: '#B8893A',
-                            700: '#966D28',
-                        },
-                        cream: {
-                            50: '#FBFAF8',
-                            100: '#F6F2EA',
-                            200: '#EDE6D8',
-                        }
-                    },
-                    fontFamily: {
-                        display: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
-                        sans: ['Archivo', 'Arial', 'Helvetica', 'sans-serif'],
-                    },
-                    boxShadow: {
-                        'card-soft': '0 4px 24px rgba(9, 24, 43, 0.045)',
-                        'card-hover': '0 14px 34px rgba(9, 24, 43, 0.09)',
-                    }
-                }
-            }
-        };
-    </script>
+    <!-- Font Archivo dan CSS disajikan dari website sendiri; sumbernya di tools/css -->
+    <link as="font" crossorigin="" href="<?= e(app_url('/assets/fonts/archivo-latin-standard-normal.woff2')) ?>" rel="preload" type="font/woff2" />
     <style>
         a[href], button:not(:disabled), summary, select, label[for], [role="button"] {
             cursor: pointer;
@@ -122,6 +81,7 @@ $bodyClass = $bodyClass ?? 'bg-white text-navy-900 font-sans antialiased selecti
             }
         }
     </style>
+    <link href="<?= e(asset_url('/assets/css/site.css')) ?>" rel="stylesheet" />
 
     <!-- Meta Pixel Code -->
     <script>
