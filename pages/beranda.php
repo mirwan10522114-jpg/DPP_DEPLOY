@@ -670,7 +670,7 @@ require __DIR__ . '/../includes/header.php';
 
                         <!-- Badan kartu: gradasi navy, riak air, garis air emas di batas foto -->
                         <div class="relative flex-1 flex flex-col">
-                            <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden" style="background: linear-gradient(165deg, #143052 0%, #0B1C31 52%, #081527 100%);">
+                            <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden" style="background: linear-gradient(180deg, #143052 0%, #0B1C31 52%, #081527 100%);">
                                 <svg class="absolute inset-0 w-full h-full" style="-webkit-mask-image: linear-gradient(120deg, transparent 22%, #000 100%); mask-image: linear-gradient(120deg, transparent 22%, #000 100%);">
                                     <rect width="100%" height="100%" fill="url(#svcRipple)" />
                                 </svg>
